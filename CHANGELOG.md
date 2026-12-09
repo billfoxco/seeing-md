@@ -8,6 +8,24 @@ The project uses a light form of semantic versioning:
 - Minor versions add or materially change guidance or behavior.
 - Major versions change the purpose or operating principles of the specification.
 
+## 1.9.0 — 2026-12-09
+
+### Added
+
+- **Before the file.** Listen for “should.” “This shouldn’t be happening” is a decision that arrived before the look. It has already happened. Start from there.
+- **Question.** Notice what is being treated as a law: “we have to,” “we can’t,” “they won’t approve it.” Ask who said it, and whether it was discovered or decided. Separate the constraint from what has been concluded about it. For AI, name an untested constraint before optimizing within it.
+- **Question.** When a decision is framed as a choice between two goods, or a situation as sides, ask what assumption makes them opposites, and whether it is one problem seen from several places. For AI, question a frame that offers only two options before choosing between them.
+- **When information or meaning is missing.** When something appears to be missing, ask whether it is absent or out of view. A search finds what it was looking for. For AI, “not found” is not “not there”: say what was searched for before reporting an absence.
+- **Leadership and AI.** When a problem survives every fix, look at what was decided about what it means. Some problems cannot be solved inside the frame in which they were set. For AI, before proposing another fix to a recurring problem, ask what the earlier fixes assumed.
+
+### Changed
+
+- Carried the additions into the README's movement summary and expected behavior.
+- Homepage: one line under the “Before AI answers” diagram, “AI solves the problem you name. Not the one you have.” The homepage reads its version from the specification, so it shows 1.9.0 without further changes.
+- No additions were made to “Notice,” which is already the longest section.
+
+This release draws on *A Course in Miracles* Lessons 75–96 and the Tina Spalding channelings that accompanied them: Lessons 76 and 88 on laws that bind only while they are obeyed; Lessons 79, 80, 87, 90 and 96 on the one problem that returns in new forms and cannot be solved inside the frame that set it; Lessons 91 and 92 on absence as a property of the viewer and on finding what one looks for; Lessons 95 and 96 on a self divided into warring parts; and Lessons 86 and 87 on “this should not be happening.” Each is translated into a nonsectarian, evidence-sensitive inquiry that leaves room for a constraint, a trade-off, or an absence to be real. The purpose and operating principles are unchanged.
+
 ## 1.8.0 — 2026-11-27
 
 ### Added
