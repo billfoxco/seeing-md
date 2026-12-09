@@ -17,8 +17,8 @@
  * reminders. While it is empty, Register opens an email to hello@seeing.md.
  *
  * STRUCTURE
- * Black hero (what it is, when, Register) → white: what we'll do, one thing
- * to bring → footer. The visitor's own time is added by script when it
+ * Black hero (what it is, when, Register) → white: what we'll do → footer.
+ * (9 December: "Bring one thing" removed; nothing to prepare.) The visitor's own time is added by script when it
  * differs from the three listed zones; without script the listed times stand.
  *
  * EDITING GUARDRAILS
@@ -114,7 +114,7 @@ const description =
       </section>
 
       <section class="agenda" aria-labelledby="agenda-title">
-        <div class="wrap agenda-grid">
+        <div class="wrap">
           <div>
             <h2 id="agenda-title">Half an hour.</h2>
             <ol class="steps">
@@ -123,10 +123,6 @@ const description =
               <li><span>03</span><p>Where to put it in your own work, then your questions.</p></li>
             </ol>
           </div>
-          <aside class="bring" aria-labelledby="bring-title">
-            <h3 id="bring-title">Bring one thing</h3>
-            <p>A problem you’ve asked AI to fix more than once.</p>
-          </aside>
         </div>
       </section>
     </main>
@@ -221,16 +217,12 @@ const description =
   .local { display: block; margin-top: 4px; font-size: 14px; color: var(--amber); }
 
   .agenda { padding-block: var(--space-100); }
-  .agenda-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: var(--space-80); align-items: start; }
   .agenda h2 { font-size: var(--section-heading); line-height: 1; }
   .steps { list-style: none; padding: 0; margin-top: var(--space-40); max-width: var(--measure); }
   .steps li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 20px; padding-block: 20px; border-top: 1px solid var(--b15); }
   .steps span { font-size: 14px; line-height: 1.75; color: var(--amber); padding-top: 2px; }
   .steps p { color: var(--b80); }
   .steps em { font-style: normal; color: var(--ink); font-weight: 500; }
-  .bring { padding: var(--space-30) var(--space-40); border: 1px solid var(--amber); }
-  .bring h3 { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--amber); line-height: 1.5; }
-  .bring p { margin-top: 10px; font-size: 24px; font-weight: 500; line-height: 1.25; }
 
   footer { padding-block: 0 var(--space-60); font-size: 14px; color: var(--b60); }
   footer .wrap { padding-top: var(--space-40); border-top: 1px solid var(--b15); }
@@ -239,7 +231,7 @@ const description =
   footer a:hover { color: var(--amber); }
 
   @media (max-width: 1000px) {
-    .hero-grid, .agenda-grid { grid-template-columns: 1fr; gap: var(--space-60); }
+    .hero-grid { grid-template-columns: 1fr; gap: var(--space-60); }
   }
   @media (max-width: 760px) {
     .site-header { padding-block: 20px; }
