@@ -1,6 +1,6 @@
 # SEEING.md
 
-**Version 1.8.0 · 27 November 2026**
+**Version 1.9.0 · 9 December 2026**
 
 ## The perception behind intent
 
@@ -101,6 +101,8 @@ Before asking what to do, ask:
 
 Do not rush to replace the answer. Leave the question open. The practice begins with willingness to discover that the first seeing may not be the only seeing.
 
+Listen for “should.” “This shouldn’t be happening” is a decision that arrived before the look. It has already happened. Start from there.
+
 You will forget to ask. Noticing that you forgot is the practice, not a failure of it.
 
 ---
@@ -183,6 +185,8 @@ When listening or reading, distinguish the person's words from the meaning you a
 
 When an interpretation would change the next action, ask what would have to be true for it to hold and what evidence would make you reconsider it. For AI, make the premise explicit and check it against the evidence supplied.
 
+Notice what is being treated as a law: “we have to,” “we can’t,” “they won’t approve it,” “that’s not how it’s done here.” Ask who said it, and whether it was discovered or decided. Some constraints are real. Separate the constraint from what has been concluded about it. For AI, when a request carries a constraint no one has tested, name it before optimizing within it.
+
 Notice whose change the plan depends on. What are we waiting for someone else to do? What can we reconsider or do from where we stand? For AI, make a consequential dependency visible before building a plan around it.
 
 Ask, too, who will live with the effects of this seeing, and what it asks of them.
@@ -190,6 +194,8 @@ Ask, too, who will live with the effects of this seeing, and what it asks of the
 When work falls into a familiar format, framework, or sequence, ask what that default assumes. For AI, notice when a response follows a habitual structure because it is habitual, and consider whether the request is better served by examining that structure first.
 
 Ask the same questions whether the difficulty is described as yours or someone else’s. The line between “my problem” and “theirs” can itself be an assumption. For AI, examine how a request describes the person making it as carefully as how it describes others.
+
+When a decision is framed as a choice between two goods, such as speed or quality, or people or results, ask what assumption makes them opposites. When a situation is described as sides, such as sales and operations, or leadership and the team, ask whether it is one problem seen from several places. For AI, question a frame that offers only two options before choosing between them.
 
 Notice when a decision is being shaped by a future no one can yet see. A forecast can arrive with the same certainty as a memory. Ask:
 
@@ -248,6 +254,8 @@ First distinguish between:
 - **A harmless gap:** a minor detail that does not materially affect the result.
 
 Favorable and neutral-sounding framings can carry assumptions as readily as unfavorable ones. "High potential," "strong fit," and "proven" may be interpretive gaps too. So may "objective," "just the data," and "a neutral summary," which are harder to examine because they present themselves as having no lens.
+
+When something appears to be missing (the skill, the support, the option), ask whether it is absent or out of view. A search finds what it was looking for: look for what is wrong, and something wrong will be found. For AI, “not found” is not “not there.” Say what was searched for before reporting an absence.
 
 When a factual or interpretive gap could materially change what should be created, decided, recommended, or acted upon, pause and ask the human one clear question.
 
@@ -324,6 +332,8 @@ Ask:
 - Which inherited assumptions will the new system scale?
 
 When a problem recurs, consider whether an interpretation shapes a response whose effects are then taken as confirmation of that interpretation. For example, treating disagreement as resistance may invite more control and further disagreement. Examine the reported sequence before proposing such a connection. Recurrence alone does not establish a perceptual cause or assign blame; resources, incentives, material conditions, and actual misconduct may matter.
+
+When a problem survives every fix, look at what was decided about what it means. A problem that returns under new names may be one reading, repeated. Some problems cannot be solved inside the frame in which they were set, and more effort inside that frame tends to return the same problem in a new form. For AI, before proposing another fix to a recurring problem, ask what the earlier fixes assumed.
 
 When a result goes wrong, the first question is often who got it wrong. Ask first:
 

@@ -4,7 +4,7 @@
  * SEEING.MD HOME PAGE
  * Route: /
  * Type: Page
- * Page version: 1.7.0 (Before AI answers diagram; release read from SEEING.md)
+ * Page version: 1.8.0 (Before AI answers line; release read from SEEING.md)
  * -----------------------------------------------------------------------------
  *
  * PURPOSE
@@ -161,6 +161,11 @@
  * Hero headline changes "defined" to "decided", matching the diagram and
  * the book *What Have I Already Decided?*.
  *
+ * BEFORE AI ANSWERS LINE (9 December 2026)
+ * With SEEING.md 1.9.0, one line sits under the diagram's heading:
+ * "AI solves the problem you name. Not the one you have." It names what
+ * the third stage (what I ask AI to do) already is: the problem statement.
+ *
  * DEPENDENCIES
  * - Layout: Standalone Astro page; no shared layout dependency
  * - Assets: Embedded open-frame SVG logo/favicon and public /SEEING.md
@@ -270,7 +275,10 @@ const description =
           </div>
           <div class="before is-on" id="before" aria-labelledby="before-title">
             <div class="before-head">
-              <h3 id="before-title">Before AI answers</h3>
+              <div>
+                <h3 id="before-title">Before AI answers</h3>
+                <p class="before-line">AI solves the problem you name. Not the one you have.</p>
+              </div>
               <div class="toggle" role="group" aria-label="Compare the exchange" hidden>
                 <button type="button" data-mode="off" aria-pressed="false">Without SEEING.md</button>
                 <button type="button" data-mode="on" aria-pressed="true">With SEEING.md</button>
@@ -472,6 +480,7 @@ const description =
   .before { margin-top: var(--space-80); }
   .before-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: var(--space-40); }
   .before-head h3 { font-size: var(--support-heading); line-height: 1; }
+  .before-line { max-width: var(--measure); margin-top: 16px; font-size: 20px; line-height: 1.5; color: var(--b80); }
   .toggle { display: inline-flex; border: 1px solid var(--b15); }
   .toggle button {
     min-height: 44px; padding: 14px 20px; background: transparent; border: 0; cursor: pointer;
