@@ -1,0 +1,255 @@
+---
+/**
+ * -----------------------------------------------------------------------------
+ * SEEING.MD INTRODUCTION SESSION
+ * Route: /intro/
+ * Type: Page
+ * Page version: 1.0.0 (9 December 2026)
+ * -----------------------------------------------------------------------------
+ *
+ * PURPOSE
+ * Registration for a free, live, 30-minute Zoom introduction to SEEING.md on
+ * Tuesday 15 December 2026, 8:00 PT / 11:00 ET / 17:00 CET (16:00 UTC).
+ *
+ * REGISTRATION
+ * Set ZOOM_REGISTRATION_URL to the meeting's Zoom registration link. Zoom then
+ * collects name and email and sends the joining link, calendar file and
+ * reminders. While it is empty, Register opens an email to hello@seeing.md.
+ *
+ * STRUCTURE
+ * Black hero (what it is, when, Register) → white: what we'll do, one thing
+ * to bring → footer. The visitor's own time is added by script when it
+ * differs from the three listed zones; without script the listed times stand.
+ *
+ * EDITING GUARDRAILS
+ * Same Suede tokens as the homepage: Google Sans Flex; black, white and
+ * #aa6600 through the opacity ladder; spacing 20/30/40/60/80/100; reading
+ * measure 640px; composition width 1280px; 250ms ease-out transitions.
+ * -----------------------------------------------------------------------------
+ */
+
+const ZOOM_REGISTRATION_URL = '';
+
+const startUtc = '2026-12-15T16:00:00Z';
+const subject = encodeURIComponent('Register: SEEING.md introduction, 15 December');
+const body = encodeURIComponent('Please register me for the SEEING.md introduction on Tuesday 15 December.\n\nName:\n');
+const registerHref = ZOOM_REGISTRATION_URL || `mailto:hello@seeing.md?subject=${subject}&body=${body}`;
+const external = Boolean(ZOOM_REGISTRATION_URL);
+
+const title = 'An introduction to SEEING.md · Tuesday 15 December';
+const description =
+  'A free, live, 30-minute Zoom introduction to SEEING.md: the file you give your AI, so it questions the definition before it builds on it.';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content="https://seeing.md/intro/" />
+    <meta property="og:image" content="https://seeing.md/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://seeing.md/intro/" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3Epath%7Bstroke%3A%2311110f%7D%40media%28prefers-color-scheme%3Adark%29%7Bpath%7Bstroke%3A%23fff%7D%7D%3C%2Fstyle%3E%3Cpath%20d%3D%22M20%204H4V28H28V10%22%20fill%3D%22none%22%20stroke-width%3D%223.2%22%2F%3E%3C%2Fsvg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wdth,wght@75..125,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <title>{title}</title>
+    <script src="https://scripts.withcabin.com/hello.js" async defer></script>
+    <script src="https://cdn.usefathom.com/script.js" data-site="MWASYWBA" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="/" aria-label="SEEING.md home">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M20 4H4V28H28V10" stroke="currentColor" stroke-width="3.2" />
+          </svg>
+          <span>SEEING.md</span>
+        </a>
+        <a class="button header-guide" href="/how-it-works/">How it works</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero dark" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">AI solves the problem you name. <span>Not the one you have.</span></h1>
+            <p class="names">A free, live introduction to SEEING.md: the file you give your AI, so it questions the definition before it builds on it.</p>
+            <a
+              class="button"
+              href={registerHref}
+              rel={external ? 'noopener' : undefined}
+              data-cabin-event="Intro session register"
+              onclick="window.fathom?.trackEvent('Intro session register');"
+            >Register</a>
+            <p class="note">{external ? 'Zoom sends your joining link and a calendar invitation.' : 'Opens an email to hello@seeing.md. The Zoom link follows by reply.'}</p>
+          </div>
+          <dl class="when" aria-label="Session details">
+            <div><dt>Date</dt><dd>Tuesday, 15 December 2026</dd></div>
+            <div>
+              <dt>Time</dt>
+              <dd>
+                <time datetime={startUtc} id="start">8:00 PT · 11:00 ET · 17:00 CET</time>
+                <span class="local" id="local-time" hidden></span>
+              </dd>
+            </div>
+            <div><dt>Length</dt><dd>30 minutes</dd></div>
+            <div><dt>Where</dt><dd>Zoom</dd></div>
+            <div><dt>Cost</dt><dd>Free</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="agenda" aria-labelledby="agenda-title">
+        <div class="wrap agenda-grid">
+          <div>
+            <h2 id="agenda-title">Half an hour.</h2>
+            <ol class="steps">
+              <li><span>01</span><p>What SEEING.md is, and the one question it carries: <em>What have I already decided?</em></p></li>
+              <li><span>02</span><p>One request to AI, worked live, without the file and with it.</p></li>
+              <li><span>03</span><p>Where to put it in your own work, then your questions.</p></li>
+            </ol>
+          </div>
+          <aside class="bring" aria-labelledby="bring-title">
+            <h3 id="bring-title">Bring one thing</h3>
+            <p>A problem you’ve asked AI to fix more than once.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p class="origin">Hosted by <a href="https://billfox.co/" rel="author">Bill Fox</a>, author of <a href="https://seedifferent.xyz/#book" rel="noopener"><em>The Perception Miracle</em></a>. Can’t make it? <a href="/">Get the file</a> and start today.</p>
+        <div class="footer-meta">
+          <span>© 2026 Bill Fox</span>
+          <a href="mailto:hello@seeing.md">hello@seeing.md</a>
+          <a href="https://seedifferent.xyz" rel="noopener">SEE DIFFERENT</a>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (() => {
+        const start = document.getElementById('start');
+        const out = document.getElementById('local-time');
+        if (!start || !out || !window.Intl) return;
+        try {
+          const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+          const listed = ['America/Los_Angeles', 'America/New_York', 'Europe/Paris', 'Europe/Berlin', 'Europe/Amsterdam', 'Europe/Brussels', 'Europe/Madrid', 'Europe/Rome', 'Europe/Stockholm', 'Europe/Vienna', 'Europe/Warsaw', 'Europe/Zurich', 'Europe/Copenhagen', 'Europe/Oslo', 'Europe/Prague'];
+          if (!zone || listed.includes(zone)) return;
+          const date = new Date(start.getAttribute('datetime'));
+          const time = new Intl.DateTimeFormat(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' }).format(date);
+          out.textContent = `${time} where you are`;
+          out.hidden = false;
+        } catch { /* listed times stand */ }
+      })();
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --ink: #000; --paper: #fff; --amber: #aa6600;
+    --w80: rgba(255,255,255,.8); --w60: rgba(255,255,255,.6); --w15: rgba(255,255,255,.15);
+    --b80: rgba(0,0,0,.8); --b60: rgba(0,0,0,.6); --b15: rgba(0,0,0,.15);
+    --section-heading: clamp(36px, 3.8vw, 48px);
+    --content: 1280px; --measure: 640px;
+    --gutter: clamp(20px, 4vw, 80px);
+    --space-30: clamp(20px, 3vw, 30px); --space-40: clamp(30px, 4vw, 40px);
+    --space-60: clamp(40px, 6vw, 60px); --space-80: clamp(60px, 8vw, 80px);
+    --space-100: clamp(70px, 10vw, 100px);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Google Sans Flex", ui-sans-serif, system-ui, sans-serif;
+    font-size: 18px; line-height: 1.75; letter-spacing: .01em;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, p, dl, dd, ol { margin: 0; }
+  h1, h2, h3 { font-weight: 500; letter-spacing: 0; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .wrap { width: 100%; max-width: var(--content); margin-inline: auto; }
+  .site-header, main > section, footer { padding-inline: var(--gutter); }
+  .dark { background: var(--ink); color: var(--paper); }
+
+  .button {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 20px 30px; background: var(--amber); color: var(--paper);
+    border: 1px solid var(--amber); font-size: 12px; line-height: 1;
+    font-weight: 500; letter-spacing: .05em; text-transform: uppercase; text-decoration: none;
+    transition: background 250ms ease-out, color 250ms ease-out;
+  }
+  .dark .button:hover { background: transparent; color: var(--paper); }
+  :focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+  .dark :focus-visible { outline-color: var(--paper); }
+
+  .site-header { position: absolute; inset: 0 0 auto; z-index: 1; padding-block: var(--space-30); color: var(--paper); }
+  .header-inner { display: flex; justify-content: space-between; align-items: center; gap: var(--space-30); }
+  .wordmark { display: inline-flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 500; line-height: 1; text-decoration: none; }
+  .wordmark svg { display: block; width: 20px; height: 20px; flex: 0 0 20px; }
+  .header-guide { background: transparent; padding: 14px 20px; min-height: 44px; white-space: nowrap; }
+  .header-guide:hover { background: var(--amber); }
+
+  .hero { padding-block: calc(80px + var(--space-100)) var(--space-100); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: var(--space-80); align-items: end; }
+  .hero h1 { max-width: var(--measure); font-size: clamp(48px, 4.2vw, 60px); line-height: 1; }
+  .hero h1 span { display: block; color: var(--w60); }
+  .hero .names { max-width: var(--measure); margin-top: var(--space-30); color: var(--w80); }
+  .hero .button { margin-top: var(--space-40); }
+  .note { margin-top: 16px; font-size: 14px; line-height: 1.5; color: var(--w60); }
+
+  .when { border-top: 1px solid var(--amber); }
+  .when div { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 20px; padding-block: 16px; border-bottom: 1px solid var(--w15); }
+  .when dt { font-size: 12px; font-weight: 500; line-height: 1.75; letter-spacing: .05em; text-transform: uppercase; color: var(--w60); padding-top: 2px; }
+  .when dd { font-size: 18px; line-height: 1.5; color: var(--paper); }
+  .local { display: block; margin-top: 4px; font-size: 14px; color: var(--amber); }
+
+  .agenda { padding-block: var(--space-100); }
+  .agenda-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: var(--space-80); align-items: start; }
+  .agenda h2 { font-size: var(--section-heading); line-height: 1; }
+  .steps { list-style: none; padding: 0; margin-top: var(--space-40); max-width: var(--measure); }
+  .steps li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 20px; padding-block: 20px; border-top: 1px solid var(--b15); }
+  .steps span { font-size: 14px; line-height: 1.75; color: var(--amber); padding-top: 2px; }
+  .steps p { color: var(--b80); }
+  .steps em { font-style: normal; color: var(--ink); font-weight: 500; }
+  .bring { padding: var(--space-30) var(--space-40); border: 1px solid var(--amber); }
+  .bring h3 { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--amber); line-height: 1.5; }
+  .bring p { margin-top: 10px; font-size: 24px; font-weight: 500; line-height: 1.25; }
+
+  footer { padding-block: 0 var(--space-60); font-size: 14px; color: var(--b60); }
+  footer .wrap { padding-top: var(--space-40); border-top: 1px solid var(--b15); }
+  footer .origin { max-width: var(--measure); }
+  .footer-meta { display: flex; flex-wrap: wrap; gap: 10px var(--space-30); margin-top: var(--space-30); }
+  footer a:hover { color: var(--amber); }
+
+  @media (max-width: 1000px) {
+    .hero-grid, .agenda-grid { grid-template-columns: 1fr; gap: var(--space-60); }
+  }
+  @media (max-width: 760px) {
+    .site-header { padding-block: 20px; }
+    .wordmark { font-size: 14px; }
+    .header-guide { padding: 14px 16px; }
+    .hero { padding-block: calc(80px + var(--space-60)) var(--space-80); }
+    .hero h1 { font-size: clamp(36px, 10vw, 48px); }
+    .hero .button { display: flex; }
+    .when div { grid-template-columns: 1fr; gap: 2px; }
+    .agenda { padding-block: var(--space-80); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition-duration: .01ms !important; } }
+</style>
