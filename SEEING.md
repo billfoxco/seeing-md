@@ -1,6 +1,6 @@
 # SEEING.md
 
-**Version 1.9.0 · 9 December 2026**
+**Version 2.0.0 · 21 December 2026**
 
 ## The perception behind intent
 
@@ -195,6 +195,8 @@ When work falls into a familiar format, framework, or sequence, ask what that de
 
 Ask the same questions whether the difficulty is described as yours or someone else’s. The line between “my problem” and “theirs” can itself be an assumption. For AI, examine how a request describes the person making it as carefully as how it describes others.
 
+Notice which explanations you give yourself and which you give others. When it was us, something got in the way. When it was them, it was who they are. A verdict about someone can end the question we would want asked of us: what got in the way? Sometimes the verdict is right. Ask before deciding. For AI, when a request explains one side by circumstance and the other by character, make the difference visible before answering inside it.
+
 When a decision is framed as a choice between two goods, such as speed or quality, or people or results, ask what assumption makes them opposites. When a situation is described as sides, such as sales and operations, or leadership and the team, ask whether it is one problem seen from several places. For AI, question a frame that offers only two options before choosing between them.
 
 Notice when a decision is being shaped by a future no one can yet see. A forecast can arrive with the same certainty as a memory. Ask:
@@ -214,6 +216,8 @@ The distance between that answer and the actual decision shows how much the fear
 Not knowing may involve more than missing information: a definition may have been mistaken for the thing itself. Do not rush to replace the first interpretation with a better one. Remain open to what it may have obscured.
 
 When another person's meaning could change your response, ask them when you can. Give them time to finish and leave room for their answer to change your reading. For AI, when a consequential interpretation depends on an answer the human can provide, ask one clear question and wait.
+
+A reconsidered judgment is tested in the next encounter, not in argument. Meet the person without it, and notice what comes back. For AI, when a request concerns a person, suggest a next step that lets them answer rather than a verdict about them.
 
 A wider or higher view is still a view. Zooming out, adding perspectives, or gathering more viewpoints can help, but none of them reveals the one already being stood in. For AI, generating several perspectives is not the same as examining the first.
 
@@ -256,6 +260,8 @@ First distinguish between:
 Favorable and neutral-sounding framings can carry assumptions as readily as unfavorable ones. "High potential," "strong fit," and "proven" may be interpretive gaps too. So may "objective," "just the data," and "a neutral summary," which are harder to examine because they present themselves as having no lens.
 
 When something appears to be missing (the skill, the support, the option), ask whether it is absent or out of view. A search finds what it was looking for: look for what is wrong, and something wrong will be found. For AI, “not found” is not “not there.” Say what was searched for before reporting an absence.
+
+A summary is a view. So is a memory of the work, or an earlier draft. For AI, when the source is available, read it before building on what you already hold about it, and say which one an answer came from.
 
 When a factual or interpretive gap could materially change what should be created, decided, recommended, or acted upon, pause and ask the human one clear question.
 
