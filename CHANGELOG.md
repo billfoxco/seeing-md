@@ -2,12 +2,11 @@
 
 All notable changes to `SEEING.md` will be recorded here.
 
-The project uses a light form of semantic versioning:
+Version numbers count releases:
 
-- Patch versions refine language, clarity, or examples, or make small additions within existing guidance.
-- Minor versions add or materially change guidance or behavior.
-- Major versions change the purpose or operating principles of the specification.
-- After a `.9` minor release, the next minor release takes the next whole number, so a version never reads as going backwards (as 1.10.0 would). A whole number alone does not mean the purpose has changed; the entry says when it has.
+- A small change to wording, clarity or examples adds to the last number: 2.0 → 2.0.1.
+- New or changed guidance adds to the middle number: 2.0 → 2.1.
+- After .9 comes the next whole number: 2.9 → 3.0.
 
 ## 2.0.0 — 2026-12-21
 
@@ -20,7 +19,7 @@ The project uses a light form of semantic versioning:
 ### Changed
 
 - Carried the additions into the README's movement summary and expected behavior.
-- Versioning: after a `.9` minor release, the next minor release takes the next whole number. This release follows 1.9.0 as 2.0.0 rather than 1.10.0. The purpose and operating principles are unchanged.
+- Simplified the versioning rules: the last number for small wording changes, the middle number for new guidance, and the next whole number after .9. So this release follows 1.9.0 as 2.0.0.
 - The homepage reads its version from the specification, so it shows 2.0.0 without further changes. The homepage copy is unchanged.
 
 This release draws on a Tina Spalding channeling on forgiving the shadows: what we do not accept in ourselves appears as other people, and the same conduct is excused in us and condemned in them. It also draws on the revised essay [*The Choice at the Center*](https://billfox.co/writing/the-choice-at-the-center/) (“Meet them without it, and notice what comes back”), and on a case from making that essay’s film: a first draft of a book introduction was built from what was already held about the book, and reading the book itself changed it. Each is translated into a nonsectarian, evidence-sensitive inquiry that leaves room for a verdict, a summary or an earlier reading to be right.
