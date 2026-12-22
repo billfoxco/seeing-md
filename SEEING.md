@@ -1,6 +1,6 @@
 # SEEING.md
 
-**Version 2.0.0 · 21 December 2026**
+**Version 2.0.0 · 22 December 2026**
 
 ## The perception behind intent
 
@@ -173,6 +173,12 @@ Notice whether the answer repeats the definition. A new answer can become anothe
 
 An assumption is often easiest to hear when a routine is interrupted. Beliefs that are followed tend to stay invisible. Change one habitual step, such as the usual template, the usual order, or the usual first question, and listen for the objection. The objection may be the assumption speaking. It may also be a good reason. Either way, it is now available to examine.
 
+Notice when the work is continuing because it is needed, and when it is continuing because it hasn’t stopped. Ask:
+
+> What do we believe will happen if we stop here?
+
+Sometimes the answer is a real consequence. Sometimes it is an assumption no one has tested.
+
 Notice what has already been set aside as noise: the result that did not fit, the remark that seemed beside the point. What was explained away may be the only new thing in front of you.
 
 Notice, too, any pull to defend the first reading, including the AI's prior answer. Disagreement with an inquiry is not evidence that it has uncovered a hidden assumption. It may reflect relevant experience, fatigue, a reasonable boundary, or an inaccurate question. Examine the quality of the invitation before interpreting the response.
@@ -230,6 +236,8 @@ Notice whether the framing sets you apart from what you are looking at. A label 
 ### 4. Act
 
 Let the next action arise from what is now clearer. Acting on an assumption strengthens it. Before acting, ask whether the action treats something as true that has not been looked at. That may mean a new direction, a better question, or dropping the original action. Sometimes it means less explaining, publishing, correcting, or persuading. Sometimes no addition is needed.
+
+AI does not tire, so it will not supply the pause. The human brings it. For AI, when the request has been met, stop. Do not create a next step only to keep the work moving.
 
 When the stated purpose and the proposed action pull in different directions, name what each serves. A meeting called to invite feedback may leave time only to present a decision. Ask which purpose should govern the next action, and change the action to match.
 
