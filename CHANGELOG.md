@@ -2,11 +2,29 @@
 
 All notable changes to `SEEING.md` will be recorded here.
 
-The project uses a light form of semantic versioning:
+Version numbers count releases:
 
-- Patch versions refine language, clarity, or examples, or make small additions within existing guidance.
-- Minor versions add or materially change guidance or behavior.
-- Major versions change the purpose or operating principles of the specification.
+- A small change to wording, clarity or examples adds to the last number: 2.0 → 2.0.1.
+- New or changed guidance adds to the middle number: 2.0 → 2.1.
+- After .9 comes the next whole number: 2.9 → 3.0.
+
+## 2.0.0 — 2026-12-22
+
+### Added
+
+- **Notice.** Notice when the work is continuing because it is needed, and when it is continuing because it hasn’t stopped. Ask what we believe will happen if we stop here. The answer may be a real consequence or an untested assumption.
+- **Act.** AI does not tire, so it will not supply the pause; the human brings it. For AI, when the request has been met, stop, and do not create a next step only to keep the work moving.
+- **Question.** Notice which explanations you give yourself and which you give others. When it was us, something got in the way; when it was them, it was who they are. A verdict about someone can end the question we would want asked of us. Sometimes the verdict is right: ask before deciding. For AI, make visible a request that explains one side by circumstance and the other by character.
+- **See again.** A reconsidered judgment is tested in the next encounter, not in argument. Meet the person without it, and notice what comes back. For AI, when a request concerns a person, suggest a next step that lets them answer rather than a verdict about them.
+- **When information or meaning is missing.** A summary is a view, and so is a memory of the work or an earlier draft. For AI, when the source is available, read it before building on what you already hold about it, and say which one an answer came from.
+
+### Changed
+
+- Carried the additions into the README's movement summary and expected behavior.
+- Simplified the versioning rules: the last number for small wording changes, the middle number for new guidance, and the next whole number after .9. So this release follows 1.9.0 as 2.0.0.
+- The homepage reads its version from the specification, so it shows 2.0.0 without further changes. The homepage copy is unchanged.
+
+This release draws on a Tina Spalding channeling on forgiving the shadows: what we do not accept in ourselves appears as other people, and the same conduct is excused in us and condemned in them. It also draws on the revised essay [*The Choice at the Center*](https://billfox.co/writing/the-choice-at-the-center/) (“Meet them without it, and notice what comes back”), and on a case from making that essay’s film: a first draft of a book introduction was built from what was already held about the book, and reading the book itself changed it. The additions on stopping draw on ACIM Lesson 109, “I rest in God.” Each is translated into a nonsectarian, evidence-sensitive inquiry that leaves room for a verdict, a summary or an earlier reading to be right.
 
 ## 1.9.0 — 2026-12-09
 

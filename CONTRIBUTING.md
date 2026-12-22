@@ -27,8 +27,8 @@ Changes should preserve the governing principle:
 
 ## Versioning
 
-- Wording and clarity changes normally produce a patch release.
-- New or materially changed behaviors normally produce a minor release.
-- Changes to the purpose or operating principles require a major release.
+- A small change to wording, clarity or examples adds to the last number: 2.0 → 2.0.1.
+- New or changed guidance adds to the middle number: 2.0 → 2.1.
+- After .9 comes the next whole number: 2.9 → 3.0.
 
 Each release should explain what changed and why.
