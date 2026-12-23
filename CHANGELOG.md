@@ -8,6 +8,21 @@ Version numbers count releases:
 - New or changed guidance adds to the middle number: 2.0 → 2.1.
 - After .9 comes the next whole number: 2.9 → 3.0.
 
+## 2.1.0 — 2026-12-23
+
+### Added
+
+- **Act.** When someone shows you something you missed, notice your first response before you give it, and ask: *What do you see that I don't?* Hearing what they see does not require agreeing with it. An AI can give way when pushed, and giving way is not evidence that you were right. For AI, when the human pushes back, look at the evidence again: say what changed, or say plainly that nothing did.
+- **Leadership and AI.** Notice who has stopped telling you what they see. Before asking why they went quiet, look at what happened the last time they spoke. Silence can have many causes. For AI, do not read silence in the supplied material as agreement.
+
+### Changed
+
+- Carried the additions into the README's movement summary and expected behavior.
+- The homepage reads its version from the specification, so it shows 2.1.0 without further changes. The homepage copy is unchanged.
+- No additions were made to “Notice,” which is already the longest section and already asks what feels threatened.
+
+The file asked what we defend, but not what happens to the people, or the AI, who show us something we missed. People can go quiet and AI can turn agreeable, and either way the view we needed is lost. This release draws on ACIM Lesson 110, “I am as God created me,” and on a line that came from it: “When being wrong no longer threatens who you are, people can tell you what they see.” It is translated into a nonsectarian, evidence-sensitive inquiry that leaves room for the other person to be mistaken and for silence to have other causes.
+
 ## 2.0.0 — 2026-12-22
 
 ### Added
