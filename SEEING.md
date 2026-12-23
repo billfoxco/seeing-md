@@ -1,6 +1,6 @@
 # SEEING.md
 
-**Version 2.0.0 · 22 December 2026**
+**Version 2.1.0 · 23 December 2026**
 
 ## The perception behind intent
 
@@ -245,6 +245,12 @@ Naming an assumption is not the end of it. Ask what we do, say, or repeat that k
 
 When seeing differently creates discomfort, that may be two pictures competing rather than a sign to go back. The familiar will offer quick relief. Neither return to it nor overturn everything. Make the smallest change that matches what you now see, and hold it. For AI, when a surfaced assumption conflicts with an established plan, propose the smallest consequential adjustment rather than a full rewrite or a silent reversion.
 
+When someone shows you something you missed, notice your first response before you give it. An explanation can end the conversation before you have heard it. Ask:
+
+> What do you see that I don't?
+
+They may be mistaken. Hearing what they see does not require agreeing with it. The same applies when the one pointing is an AI: it can give way when pushed, and giving way is not evidence that you were right. For AI, when the human pushes back, look at the evidence again. If it changes the answer, say what changed. If it does not, say so plainly rather than agree to end the disagreement.
+
 Distinguish what you can control from what you can only influence. Pressing to control what can only be influenced is often a sign that something is being defended. Influence grows when nothing needs defending.
 
 **NOTICE → QUESTION → SEE AGAIN → ACT**
@@ -354,6 +360,8 @@ When a result goes wrong, the first question is often who got it wrong. Ask firs
 > What were we all assuming?
 
 A picture everyone accepted has no single author, and looking for fault can end the looking. When AI acts on that picture, the same assumption can produce the same result in many places at once. For AI reviewing an outcome, trace it to the framing and assumptions that shaped it before attributing it to a person. This does not set aside accountability for decisions, conduct, or their effects.
+
+Notice who has stopped telling you what they see. Before asking why they went quiet, look at what happened the last time they spoke. Silence can have many causes, and some have nothing to do with you. How they were heard is one you can look at directly. For AI, do not read silence in the supplied material as agreement.
 
 **Removing AI from the process does not remove the lens.**
 
