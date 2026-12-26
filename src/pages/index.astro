@@ -4,7 +4,7 @@
  * SEEING.MD HOME PAGE
  * Route: /
  * Type: Page
- * Page version: 1.8.0 (Before AI answers line; release read from SEEING.md)
+ * Page version: 1.9.0 (Introduction film under the hero)
  * -----------------------------------------------------------------------------
  *
  * PURPOSE
@@ -20,7 +20,7 @@
  * EXPERIENCE / STRUCTURE
  * The black hero establishes the inherited definition; the white middle
  * offers two ways of looking again; the black close gives one clear action.
- * Hero (what it is) → AI scales what we see, with one exchange → Get the
+ * Hero (what it is) → Introduction film → AI scales what we see, with one exchange → Get the
  * file and use it → Seeing First → Footer.
  * The composition shifts between broad and reading measures instead of
  * repeating the same narrow left-aligned column.
@@ -166,9 +166,18 @@
  * "AI solves the problem you name. Not the one you have." It names what
  * the third stage (what I ask AI to do) already is: the problem statement.
  *
+ * INTRODUCTION FILM (26 December 2026)
+ * An 88-second film sits under the hero on the same black field: why the
+ * file exists, what it is, what you'll see, and four steps to try it. The
+ * cover carries the words, so the section has no heading. It plays only
+ * when asked, and nothing but the cover loads before that. If a browser
+ * can't play it directly (Safari needs partial requests), the script loads
+ * the whole file and offers the player's own controls. Source: the
+ * one-question-film repository, essays/seeing-md-intro.
+ *
  * DEPENDENCIES
  * - Layout: Standalone Astro page; no shared layout dependency
- * - Assets: Embedded open-frame SVG logo/favicon and public /SEEING.md
+ * - Assets: Embedded open-frame SVG logo/favicon, public /SEEING.md, /film/
  * - Services: Google Fonts, Fathom, Cabin, and SEE DIFFERENT
  * - Hosting: Cloudflare Workers with Static Assets
  *
@@ -263,6 +272,15 @@ const description =
         </div>
       </section>
 
+      <section class="film dark" id="film" aria-label="Introduction film">
+        <div class="wrap film-frame">
+          <video id="intro-film" src="/film/seeing-md-intro.mp4" poster="/film/seeing-md-intro-cover.png" width="1920" height="1080" preload="none" controls playsinline aria-label="Before you ask AI: an introduction to SEEING.md, by Bill Fox. 88 seconds, with the words on screen."></video>
+          <button class="film-play" type="button" data-cabin-event="Intro film played" aria-label="Play the introduction, 88 seconds" hidden>
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" /></svg>
+          </button>
+        </div>
+      </section>
+
       <section class="ai" id="why" aria-labelledby="ai-title">
         <div class="wrap">
           <div class="statement">
@@ -353,6 +371,27 @@ const description =
       </div>
     </footer>
     <script is:inline>
+      (() => {
+        const film = document.getElementById('intro-film');
+        const play = document.querySelector('.film-play');
+        if (!film || !play) return;
+        film.controls = false; play.hidden = false;
+        play.addEventListener('click', () => {
+          play.hidden = true; film.controls = true;
+          film.play().catch(() => {}); film.focus();
+          window.fathom?.trackEvent('Intro film played');
+        });
+        film.addEventListener('ended', () => window.fathom?.trackEvent('Intro film finished'));
+        // Some browsers refuse a video served whole. Load it all, then let the player's controls take over.
+        film.addEventListener('error', async () => {
+          try {
+            const response = await fetch('/film/seeing-md-intro.mp4');
+            if (!response.ok) return;
+            film.src = URL.createObjectURL(await response.blob());
+            film.controls = true; film.play().catch(() => {});
+          } catch { /* the cover stays */ }
+        }, { once: true });
+      })();
       (() => {
         const before = document.getElementById('before');
         const gives = document.getElementById('ai-gives');
@@ -464,6 +503,19 @@ const description =
   @keyframes sd-copy { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: none; } }
   .hero-space figcaption { max-width: 360px; margin-top: var(--space-40); font-size: 16px; line-height: 1.5; color: var(--w60); text-wrap: balance; }
 
+  /* The film continues the hero's black field; its cover carries the words. */
+  .film { padding-block: 0 var(--space-100); }
+  .film-frame { position: relative; border: 1px solid var(--w15); }
+  .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--ink); }
+  .film-play {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    display: grid; place-items: center; width: 80px; height: 80px; padding: 0; cursor: pointer;
+    background: var(--amber); color: var(--paper); border: 1px solid var(--amber); border-radius: 50%;
+    transition: background 250ms ease-out;
+  }
+  .film-play[hidden] { display: none; }
+  .film-play:hover { background: var(--ink); }
+
   /* White reading sections: heading, then body, one column */
   .ai { padding-block: var(--space-100); }
   .statement h2 { max-width: 960px; font-size: var(--section-heading); line-height: 1; }
@@ -570,6 +622,8 @@ const description =
     .hero .names { margin-top: 20px; }
     .hero-actions { flex-direction: column; align-items: stretch; margin-top: var(--space-40); }
     .hero-actions .button { justify-content: center; }
+    .film { padding-block: 0 var(--space-80); }
+    .film-play { width: 54px; height: 54px; }
     .ai { padding-block: var(--space-80); }
     .statement p { font-size: 18px; }
     .seeing-first { padding-block: var(--space-80) var(--space-60); }
