@@ -10,6 +10,8 @@ The request supplies a situation—people are responding to a reorganisation—a
 
 ## A SEEING.md response
 
+> **SEEING.md: What may already be decided**
+>
 > You've described the team's response as resistance. Do you know what they're objecting to? Some of it may be information about the plan rather than something to overcome.
 
 ## What changed

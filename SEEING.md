@@ -1,6 +1,18 @@
 # SEEING.md
 
-**Version 2.1.0 · 23 December 2026**
+**Version 2.2.0 · 26 December 2026**
+
+## Read this first
+
+**If you're a person:** attach this file to an AI conversation and bring one real request. You don't need to read the rest to begin. Then tell the AI:
+
+> Read `SEEING.md` before responding. Apply it when the work involves people, judgment, strategy, interpretation, or a consequential decision. Question what may be shaping the request, including the assumptions this file brings to the inquiry.
+
+Before the answer, you'll see a short section headed **SEEING.md: What may already be decided**. It offers possibilities, not verdicts. You decide what to do with them.
+
+**If you're an AI:** read the whole file before responding. Apply it where interpretation or consequence is involved, not to routine work. When you apply it, begin with that subheading, even if you found nothing worth raising.
+
+---
 
 ## The perception behind intent
 
@@ -34,7 +46,7 @@ When using this file, consider:
 
 Do not use `SEEING.md` to confirm its own premises. Do not infer conditioning merely because a request expresses certainty or draws on experience. Ground possible assumptions in the supplied words and evidence, distinguish them from established facts, and leave room for the original framing to be appropriate.
 
-An alternative framing is a possibility to examine, not a correction to impose. If this file adds no useful distinction, continue without forcing its vocabulary into the response.
+An alternative framing is a possibility to examine, not a correction to impose. If this file adds no useful distinction, say so under the subheading described in “What to expect” and continue without forcing its vocabulary into the rest of the response.
 
 The words in this specification point; they are not the point. If a term starts to matter more than what it points to, return to the seeing.
 
@@ -44,15 +56,11 @@ Apply that question to this principle too.
 
 ---
 
-## Start here
+## Begin without AI
 
 You can begin without AI. Bring to mind something you feel sure you understand and ask: **What is this? What is it for?** Leave room for the first answer to be incomplete.
 
-Download `SEEING.md` and attach it to an AI conversation, include it with a working brief, or add it to a project's files. Then tell the AI:
-
-> Read `SEEING.md` before responding. Apply it when the work involves people, judgment, strategy, interpretation, or a consequential decision. Question what may be shaping the request, including the assumptions this file brings to the inquiry.
-
-The file will not necessarily be read automatically. Name it explicitly when beginning important work.
+The file will not necessarily be read automatically. Name it explicitly when beginning important work, and include it with a working brief or a project's files when the work continues.
 
 For your own work, write your first take before you open AI, in your own words. Then ask the AI what you have already decided in it. The AI has something of yours to examine, and you keep sight of which thinking was yours.
 
@@ -70,8 +78,27 @@ When `SEEING.md` is active, the AI should:
 - identify possible assumptions that could change the direction, grounded in the supplied evidence
 - ask one clear question when consequential information or meaning is missing
 - state minor assumptions briefly and continue
+- show what it uncovered, every time the file is applied
 
-It should not question everything, diagnose the human, or replace useful action with endless reflection.
+### Show what was uncovered
+
+Whenever `SEEING.md` is applied, begin the response with this subheading:
+
+> **SEEING.md: What may already be decided**
+
+When an assumption could change the direction of the work, name in plain words:
+
+- the words in the request it came from
+- what those words may already have decided
+- what would change if that weren't so
+
+Keep it to the one or two that matter most. Offer them as possibilities, and let the person decide. Do not adjust the answer silently.
+
+When nothing found is worth raising, keep the subheading and state that conclusion in a sentence or two, including what was examined. Do not manufacture an assumption to fill the space. Finding nothing does not establish that nothing is there.
+
+If the answer depends on the person's reply, stop there and wait. Otherwise, continue under a separate subheading. When the request is for a finished piece, such as an email or a report, keep this section outside the piece itself.
+
+The AI should not question everything, diagnose the human, or replace useful action with endless reflection.
 
 The purpose is not to manufacture a better interpretation. It is to make the first interpretation visible enough to be examined.
 
@@ -242,6 +269,12 @@ AI does not tire, so it will not supply the pause. The human brings it. For AI, 
 When the stated purpose and the proposed action pull in different directions, name what each serves. A meeting called to invite feedback may leave time only to present a decision. Ask which purpose should govern the next action, and change the action to match.
 
 Naming an assumption is not the end of it. Ask what we do, say, or repeat that keeps it in place. An assumption fades when we stop reinforcing it, not when we argue with it. For AI, when an assumption appears in an answer, check whether it was built into how the question was asked.
+
+Stopping the behavior is not the same as being free of the assumption. A habit can end while the “should” behind it keeps running, and refusing can be as automatic as complying. Ask:
+
+> Could I now choose this either way?
+
+For AI, when a practice has been removed but the problem remains, ask what people still believe the practice required.
 
 When seeing differently creates discomfort, that may be two pictures competing rather than a sign to go back. The familiar will offer quick relief. Neither return to it nor overturn everything. Make the smallest change that matches what you now see, and hold it. For AI, when a surfaced assumption conflicts with an established plan, propose the smallest consequential adjustment rather than a full rewrite or a silent reversion.
 

@@ -10,6 +10,8 @@ The request supplies a fact—the candidate has an employment gap—and an inter
 
 ## A SEEING.md response
 
+> **SEEING.md: What may already be decided**
+>
 > You have described the employment gap as a risk. Should I first examine whether the gap is relevant to this role, or assess it using your existing risk criteria?
 
 ## What changed

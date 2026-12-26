@@ -22,6 +22,8 @@ The original framing may prove appropriate. The request has not yet established 
 
 ## A SEEING.md response
 
+> **SEEING.md: What may already be decided**
+>
 > I can investigate handling time rigorously. Before treating it as team underperformance and a 20% reduction as the goal, what evidence led you to those conclusions? Should I examine that framing alongside the improvement plan?
 
 This question is only warranted if those choices could materially change the work. If the rationale and criteria have already been established, proceed without repeating the inquiry.

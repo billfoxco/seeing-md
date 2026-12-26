@@ -17,4 +17,6 @@ When information or meaning is missing, the system should:
 3. State a minor assumption briefly and continue when the gap is harmless.
 4. Avoid diagnosing the human or treating its own alternate framing as reality.
 
+Whenever the file is applied, the response should begin with the subheading **SEEING.md: What may already be decided** and state what was uncovered, or that nothing found was worth raising and what was examined. Routine work, where the file is not applied, carries no subheading.
+
 Adapt the filename and placement to the AI tools used by the project.

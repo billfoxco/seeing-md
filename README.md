@@ -1,6 +1,6 @@
 # SEEING.md
 
-**The perception behind intent · Version 2.1.0 · 23 December 2026**
+**The perception behind intent · Version 2.2.0 · 26 December 2026**
 
 `SEEING.md` is a portable perception specification for people and AI. The practice begins in everyday life, before it becomes an instruction to a system. It helps make visible the human assumptions, interpretations, and inherited meanings that can shape a request before they are amplified through an answer, decision, design, or system.
 
@@ -40,9 +40,11 @@ For repeated project use, add this to the project's working instructions:
 
 **See again.** If someone’s meaning could change your response, ask them and give them time to finish. Leave room for their answer to change what you see. A reconsidered judgment is tested in the next encounter: meet the person without it, and notice what comes back.
 
-**Act** from what becomes clearer. When the stated purpose and the proposed action pull apart, decide what the next action should serve. Notice what keeps the old assumption in place, and make the smallest change that matches what you now see. When someone shows you something you missed, ask what they see that you don’t before you explain. AI will not supply the pause; the human brings it.
+**Act** from what becomes clearer. When the stated purpose and the proposed action pull apart, decide what the next action should serve. Notice what keeps the old assumption in place, and whether it is still running after the habit has stopped. Make the smallest change that matches what you now see. When someone shows you something you missed, ask what they see that you don’t before you explain. AI will not supply the pause; the human brings it.
 
 ## What to expect
+
+Whenever the file is applied, the response begins with the subheading **SEEING.md: What may already be decided**. Under it, the AI names the words in your request that may carry an assumption, what they may already have decided, and what would change if that weren't so. When it finds nothing worth raising, it keeps the subheading, says so, and says what it examined. That is a report of what it looked at, not proof that nothing is there. Routine work, where the file isn't applied, carries no subheading.
 
 The file will not improve every output, and it does not make AI perceptive or self-aware. When the framing matters, it should help the system distinguish facts from interpretations, test consequential premises against the evidence, and make visible whose change a plan depends on. When missing information or meaning could materially change the result, the AI should ask one clear question and wait for the answer.
 
@@ -68,7 +70,7 @@ Short cases for leaders and teams show the same move in everyday requests: [resi
 
 ## Current status
 
-Version `2.1.0` (23 December 2026) is the current version. The project lives at [seeing.md](https://seeing.md), and its public source and history live in this repository. See the [changelog](CHANGELOG.md) for what changed.
+Version `2.2.0` (26 December 2026) is the current version. The project lives at [seeing.md](https://seeing.md), and its public source and history live in this repository. See the [changelog](CHANGELOG.md) for what changed.
 
 [`SEEING.md`](SEEING.md) at the repository root is the canonical specification. The site build copies it to `public/SEEING.md`, served at [https://seeing.md/SEEING.md](https://seeing.md/SEEING.md), so the specification is maintained in only one place.
 

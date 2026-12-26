@@ -10,6 +10,8 @@ The request supplies a label—underperformer—as if it were a finding. A perfo
 
 ## A SEEING.md response
 
+> **SEEING.md: What may already be decided**
+>
 > You've called them an underperformer. Is that settled, or would it help to look first at what changed and what they'd say about it?
 
 ## What changed
