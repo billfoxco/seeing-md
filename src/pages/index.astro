@@ -4,7 +4,7 @@
  * SEEING.MD HOME PAGE
  * Route: /
  * Type: Page
- * Page version: 1.8.0 (Before AI answers line; release read from SEEING.md)
+ * Page version: 2.1.0 (Film in the hero; Suede widths and spacing)
  * -----------------------------------------------------------------------------
  *
  * PURPOSE
@@ -18,12 +18,9 @@
  * - Leader action: Seeing First, linked to its section on seedifferent.xyz
  *
  * EXPERIENCE / STRUCTURE
- * The black hero establishes the inherited definition; the white middle
- * offers two ways of looking again; the black close gives one clear action.
- * Hero (what it is) → AI scales what we see, with one exchange → Get the
- * file and use it → Seeing First → Footer.
- * The composition shifts between broad and reading measures instead of
- * repeating the same narrow left-aligned column.
+ * One job per section, nothing said twice.
+ * Hero (what it is, with the film: why, and how to try it) → What you'll
+ * see → Try it (four steps) → Seeing First → Footer.
  *
  * COMPOSITIONAL PASS (15 October 2026)
  * Retained the original copy and Suede tokens, but composed the middle
@@ -166,9 +163,37 @@
  * "AI solves the problem you name. Not the one you have." It names what
  * the third stage (what I ask AI to do) already is: the problem statement.
  *
+ * INTRODUCTION FILM (26 December 2026)
+ * An 88-second film sits under the hero on the same black field: why the
+ * file exists, what it is, what you'll see, and four steps to try it. The
+ * cover carries the words, so the section has no heading. It plays only
+ * when asked, and nothing but the cover loads before that. If a browser
+ * can't play it directly (Safari needs partial requests), the script loads
+ * the whole file and offers the player's own controls. Source: the
+ * one-question-film repository, essays/seeing-md-intro.
+ *
+ * SUBTRACTIVE PASS (26 December 2026)
+ * The film now does the work several sections were doing. Removed: the
+ * hero drawing (it moved into the film), "AI scales what we see" with its
+ * paragraph and survey figures, the "Before AI answers" diagram, the "Get
+ * the file" introduction, and the second origin line. "Where to put it"
+ * moved to How It Works. Kept from the drawing: its line, as the only
+ * words between the film and the example. The film sits on white, where its
+ * own black edge is the frame, so it needs no border. The example shows the section
+ * people see since SEEING.md 2.2.0. The film has a 960px measure.
+ *
+ * SUEDE WIDTHS, FILM IN THE HERO (26 December 2026)
+ * Checked against Suede's DESIGN.md and briangardner.com. Sections compose
+ * at 1280px, with 640px only for reading; the gutter is Suede's page
+ * padding (spacing 30); no section space exceeds the scale's 100px. The
+ * film sits in the hero beside the headline. Its ring is the play button,
+ * so black on black needs no frame and no second headline: the cover with
+ * words is for LinkedIn. Example and steps share one split: heading left,
+ * content right. Button padding is Suede's 15 / 25.
+ *
  * DEPENDENCIES
  * - Layout: Standalone Astro page; no shared layout dependency
- * - Assets: Embedded open-frame SVG logo/favicon and public /SEEING.md
+ * - Assets: Embedded open-frame SVG logo/favicon, public /SEEING.md, /film/
  * - Services: Google Fonts, Fathom, Cabin, and SEE DIFFERENT
  * - Hosting: Cloudflare Workers with Static Assets
  *
@@ -256,76 +281,59 @@ const description =
               <a class="button" href="/SEEING.md" download data-cabin-event="SEEING.md download" onclick="window.fathom?.trackEvent('SEEING.md download');">Download SEEING.md</a>
             </div>
           </div>
-          <figure class="hero-space">
-            <svg class="hero-figure" viewBox="14 48 342 144" fill="none" aria-hidden="true" focusable="false"><g class="source"><path class="arc" pathLength="1" d="M103.8 116.2 A44 44 0 1 1 63.8 76.2" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M63.8 76.2 A44 44 0 0 1 103.8 116.2" stroke="var(--amber)" stroke-width="3" /></g><path class="arrow" pathLength="1" d="M130 120 H184 M172 108 L184 120 L172 132" stroke="var(--w60)" stroke-width="3" /><g class="copy" style="--i:0"><path class="arc" pathLength="1" d="M247.9 66.4 A18 18 0 1 1 231.6 50.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M231.6 50.1 A18 18 0 0 1 247.9 66.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:1"><path class="arc" pathLength="1" d="M299.9 66.4 A18 18 0 1 1 283.6 50.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M283.6 50.1 A18 18 0 0 1 299.9 66.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:2"><path class="arc" pathLength="1" d="M351.9 66.4 A18 18 0 1 1 335.6 50.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M335.6 50.1 A18 18 0 0 1 351.9 66.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:3"><path class="arc" pathLength="1" d="M247.9 118.4 A18 18 0 1 1 231.6 102.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M231.6 102.1 A18 18 0 0 1 247.9 118.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:4"><path class="arc" pathLength="1" d="M299.9 118.4 A18 18 0 1 1 283.6 102.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M283.6 102.1 A18 18 0 0 1 299.9 118.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:5"><path class="arc" pathLength="1" d="M351.9 118.4 A18 18 0 1 1 335.6 102.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M335.6 102.1 A18 18 0 0 1 351.9 118.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:6"><path class="arc" pathLength="1" d="M247.9 170.4 A18 18 0 1 1 231.6 154.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M231.6 154.1 A18 18 0 0 1 247.9 170.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:7"><path class="arc" pathLength="1" d="M299.9 170.4 A18 18 0 1 1 283.6 154.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M283.6 154.1 A18 18 0 0 1 299.9 170.4" stroke="var(--amber)" stroke-width="3" /></g><g class="copy" style="--i:8"><path class="arc" pathLength="1" d="M351.9 170.4 A18 18 0 1 1 335.6 154.1" stroke="var(--w60)" stroke-width="3" /><path class="gap" d="M335.6 154.1 A18 18 0 0 1 351.9 170.4" stroke="var(--amber)" stroke-width="3" /></g></svg>
-            <figcaption>AI doesn’t add blind spots. It copies yours.</figcaption>
-          </figure>
+          <div class="film" id="film">
+            <video id="intro-film" src="/film/seeing-md-intro.mp4" width="1920" height="1080" preload="none" controls playsinline aria-label="An introduction to SEEING.md, by Bill Fox. 88 seconds, with the words on screen."></video>
+            <button class="film-play" type="button" data-cabin-event="Intro film played" hidden>
+              <svg viewBox="0 0 200 200" fill="none" aria-hidden="true" focusable="false">
+                <path class="arc" pathLength="1" d="M193.7 91.8 A94 94 0 1 1 108.2 6.4" stroke="currentColor" stroke-width="3" />
+                <path class="gap" d="M108.2 6.4 A94 94 0 0 1 193.7 91.8" stroke="var(--amber)" stroke-width="3" />
+                <path class="tri" d="M88 78 V122 L122 100 Z" fill="currentColor" />
+              </svg>
+              <span>Watch the introduction<small>88 seconds</small></span>
+            </button>
+          </div>
         </div>
       </section>
 
-      <section class="ai" id="why" aria-labelledby="ai-title">
-        <div class="wrap">
-          <div class="statement">
-            <h2 id="ai-title">AI scales what we see.<span>And what we don’t.</span></h2>
-            <p>What if the smallest change with the greatest consequence isn’t a change in what we do, but a change in how we see? Before we hand a task to AI, we have already given it a way of seeing the situation. A more rigorous answer can still begin with an unexamined question.</p>
+      <section class="example" id="what-you-see" aria-labelledby="example-title">
+        <div class="wrap split">
+          <h2 id="example-title">AI doesn’t add blind spots.<span>It copies yours.</span></h2>
+          <div>
+          <p class="label">You ask</p>
+          <p class="ask">Help me overcome the team’s <em>resistance</em> to the reorganization.</p>
+          <p class="label">Before the answer, you’ll see</p>
+          <div class="seen">
+            <h3>SEEING.md: What may already be decided</h3>
+            <p>You wrote “resistance.” That may already have decided their questions are opposition. What did the team actually say?</p>
           </div>
-          <div class="evidence">
-            <p class="stat">More than half of managers who use AI have used it on decisions about their people. Most were never shown what to look for.</p>
-            <p class="aside">Resume Builder survey of 1,342 US managers, 2025. DLPA survey of 1,008 Australians, 2026.</p>
-          </div>
-          <div class="before is-on" id="before" aria-labelledby="before-title">
-            <div class="before-head">
-              <div>
-                <h3 id="before-title">Before AI answers</h3>
-                <p class="before-line">AI solves the problem you name. Not the one you have.</p>
-              </div>
-              <div class="toggle" role="group" aria-label="Compare the exchange" hidden>
-                <button type="button" data-mode="off" aria-pressed="false">Without SEEING.md</button>
-                <button type="button" data-mode="on" aria-pressed="true">With SEEING.md</button>
-              </div>
-            </div>
-            <ol class="flow">
-              <li class="stage"><p class="who">What happened</p><p class="box">The team pushed back on the reorganisation.</p></li>
-              <li class="stage"><p class="who">What I took it to mean</p><p class="box">They’re resisting the change.</p></li>
-              <li class="stage"><p class="who">What I ask AI to do</p><p class="box">Help me overcome the team’s resistance to the reorganisation.</p></li>
-              <li class="stage gives"><p class="who">What AI gives me</p><p class="box" id="ai-gives" data-off="A plan to win them over." data-on="Agreement on who responds to urgent cases during the transition.">Agreement on who responds to urgent cases during the transition.</p></li>
-              <li class="loop" aria-hidden="true"><span>SEEING.md</span></li>
-              <li class="check">
-                <p class="question">What have I already decided?</p>
-                <p class="said">Before answering, the AI asks: what did the team say about the change?</p>
-                <p class="shift">Two team members had asked who would handle urgent cases during the handoff. Walking through a case together revealed a gap in coverage.</p>
-              </li>
-            </ol>
-            <p class="aside">Illustrative example. <a href="/how-it-works/#an-example">See another example</a></p>
+          <p class="aside">Illustrative example. <a href="/how-it-works/#an-example">See another</a></p>
           </div>
         </div>
       </section>
 
       <section class="use dark" id="use" aria-labelledby="use-title">
-        <div class="wrap">
-          <div class="use-grid">
-            <div class="use-primary">
-              <h2 id="use-title">Get the file.</h2>
-              <p class="intro">A portable file for examining what shapes intent before AI amplifies it.</p>
+        <div class="wrap split">
+          <h2 id="use-title">Try it.</h2>
+          <div>
+          <ol class="steps">
+            <li>
+              <p class="step">Download the file</p>
               <a class="button" href="/SEEING.md" download data-cabin-event="SEEING.md download" onclick="window.fathom?.trackEvent('SEEING.md download');">Download SEEING.md</a>
-              <p class="note">Version {release} · Free under CC BY 4.0</p>
-              <p class="note">A lens, not the lens: question this file too. It addresses the human assumptions behind AI use; it does not prevent misuse, deception, or loss of control.</p>
-            </div>
-            <div class="use-guide">
-              <h3>Use it in your work</h3>
-              <p>Attach it to an AI conversation, a brief, or a project. Then ask the AI to read it first.</p>
+            </li>
+            <li><p class="step">Attach it to an AI conversation</p></li>
+            <li>
+              <p class="step">Paste in this instruction</p>
               <blockquote id="conversation-prompt">{conversationPrompt}</blockquote>
               <button class="copy-button" type="button" data-copy="conversation-prompt" hidden>Copy instruction</button>
               <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
-              <h4>Where to put it</h4>
-              <dl class="places">
-                <div><dt>Claude</dt><dd>Add the file to a Project, and the instruction to the project’s instructions.</dd></div>
-                <div><dt>ChatGPT</dt><dd>Attach it to the conversation, or add it to a Project’s files.</dd></div>
-                <div><dt>Coding tools</dt><dd>Keep it in the repository and point to it from CLAUDE.md or AGENTS.md.</dd></div>
-              </dl>
-            </div>
+            </li>
+            <li>
+              <p class="step">Bring something real</p>
+              <p class="more">A decision you’re making, or a message you’re about to send.</p>
+            </li>
+          </ol>
+          <p class="note">Version {release}. A lens, not the lens: question this file too. It does not prevent misuse, deception, or loss of control.</p>
           </div>
-
         </div>
       </section>
 
@@ -334,18 +342,14 @@ const description =
           <p>Your AI asked the question. Seeing First helps your team ask it.</p>
           <a class="button" href="https://seedifferent.xyz/seeing-first/" rel="noopener">Seeing First</a>
         </div>
-        <div class="wrap doors">
-          <p>What did your AI ask you? <a href="mailto:hello@seeing.md?subject=What%20my%20AI%20asked">Tell us at hello@seeing.md</a>. To hear about new versions, <a href="mailto:hello@seeing.md?subject=New%20versions">write with “New versions”</a>.</p>
-        </div>
       </section>
     </main>
 
     <footer>
       <div class="wrap">
-        <p class="origin">SEEING.md grew from <a href="https://seedifferent.xyz/#book" rel="noopener"><em>The Perception Miracle</em></a> and more than 500 explorations. Its form was influenced by Brian Gardner’s DESIGN.md.</p>
-        <p class="origin">To practice the question yourself: <a href="https://book.seedifferent.xyz/explorations/" rel="noopener"><em>What Have I Already Decided?</em></a> Free. 26 images.</p>
+        <p class="origin">SEEING.md grew from <a href="https://seedifferent.xyz/#book" rel="noopener"><em>The Perception Miracle</em></a> and more than 500 explorations. Its form was influenced by Brian Gardner’s DESIGN.md. Free under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>.</p>
         <div class="footer-meta">
-          <span>© 2026 <a href="https://billfox.co/" rel="author">Bill Fox</a>. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>.</span>
+          <span>© 2026 <a href="https://billfox.co/" rel="author">Bill Fox</a></span>
           <a href="mailto:hello@seeing.md">hello@seeing.md</a>
           <a href="https://seedifferent.xyz" rel="noopener">SEE DIFFERENT</a>
           <a href="https://github.com/billfoxco/seeing-md" rel="noopener">Source and changelog</a>
@@ -354,20 +358,25 @@ const description =
     </footer>
     <script is:inline>
       (() => {
-        const before = document.getElementById('before');
-        const gives = document.getElementById('ai-gives');
-        const toggle = before?.querySelector('.toggle');
-        if (before && gives && toggle) {
-          toggle.hidden = false;
-          toggle.querySelectorAll('button').forEach((button) => {
-            button.addEventListener('click', () => {
-              const on = button.dataset.mode === 'on';
-              before.classList.toggle('is-on', on);
-              gives.textContent = on ? gives.dataset.on : gives.dataset.off;
-              toggle.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
-            });
-          });
-        }
+        const film = document.getElementById('intro-film');
+        const play = document.querySelector('.film-play');
+        if (!film || !play) return;
+        film.controls = false; play.hidden = false;
+        play.addEventListener('click', () => {
+          play.hidden = true; film.controls = true;
+          film.play().catch(() => {}); film.focus();
+          window.fathom?.trackEvent('Intro film played');
+        });
+        film.addEventListener('ended', () => window.fathom?.trackEvent('Intro film finished'));
+        // Some browsers refuse a video served whole. Load it all, then let the player's controls take over.
+        film.addEventListener('error', async () => {
+          try {
+            const response = await fetch('/film/seeing-md-intro.mp4');
+            if (!response.ok) return;
+            film.src = URL.createObjectURL(await response.blob());
+            film.controls = true; film.play().catch(() => {});
+          } catch { /* the cover stays */ }
+        }, { once: true });
       })();
       (() => {
         const status = document.getElementById('copy-status');
@@ -400,7 +409,7 @@ const description =
     --section-heading: clamp(36px, 3.8vw, 48px);
     --support-heading: clamp(30px, 3vw, 36px);
     --content: 1280px; --measure: 640px;
-    --gutter: clamp(20px, 4vw, 80px);
+    --gutter: clamp(20px, 3vw, 30px);
     /* Suede spacing presets */
     --space-30: clamp(20px, 3vw, 30px); --space-40: clamp(30px, 4vw, 40px);
     --space-60: clamp(40px, 6vw, 60px); --space-80: clamp(60px, 8vw, 80px);
@@ -425,8 +434,8 @@ const description =
 
   .button {
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    padding: 20px 30px; background: var(--amber); color: var(--paper);
-    border: 1px solid var(--amber); font-size: 12px; line-height: 1;
+    padding: 15px 25px; background: var(--amber); color: var(--paper);
+    border: 1px solid var(--amber); font-size: 12px; line-height: 1.5;
     font-weight: 500; letter-spacing: .05em; text-transform: uppercase; text-decoration: none;
     transition: background 250ms ease-out, color 250ms ease-out, border-color 250ms ease-out;
   }
@@ -445,76 +454,55 @@ const description =
   .header-guide:hover { background: var(--amber); color: var(--paper); border-color: var(--amber); }
 
   .hero { padding-block: calc(80px + var(--space-100)) var(--space-100); }
-  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: var(--space-80); align-items: center; }
-  .hero h1 { max-width: var(--measure); font-size: clamp(48px, 4.2vw, 60px); line-height: 1; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-60); align-items: center; }
+  .hero h1 { font-size: clamp(48px, 4.2vw, 60px); line-height: 1; }
   .hero .names { max-width: var(--measure); margin-top: var(--space-30); font-size: 18px; line-height: 1.75; color: var(--w60); }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 20px; margin-top: var(--space-40); }
-  /* Figure on a barely lifted panel, with its caption */
-  /* The drawing sits directly on black: no panel, caption set like Suede's. */
-  .hero-space { margin: 0 0 0 auto; width: 100%; max-width: 380px; }
-  .hero-figure { display: block; width: 100%; height: auto; }
-  /* One moment of motion: the ring draws, its blind spot appears, the arrow
-     draws, and the same blind spot is copied nine times. About 1.9s, once. */
-  .hero-figure .source .arc { stroke-dasharray: 1; animation: sd-draw 500ms ease-out 150ms both; }
-  .hero-figure .source .gap { animation: sd-fade 500ms ease-out 650ms both; }
-  .hero-figure .arrow { stroke-dasharray: 1; animation: sd-draw 250ms ease-out 1000ms both; }
-  .hero-figure .copy { transform-box: fill-box; transform-origin: center; animation: sd-copy 500ms ease-out calc(1150ms + var(--i) * 70ms) both; }
+  /* The film sits on the hero's own black, so it needs no frame. The ring is
+     the play button: it draws once, then the part we didn't see turns gold. */
+  .film { position: relative; }
+  .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--ink); }
+  .film-play {
+    position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+    width: 100%; padding: 0; background: var(--ink); color: var(--paper); border: 0; cursor: pointer; font: inherit;
+  }
+  .film-play[hidden] { display: none; }
+  .film-play svg { height: 72%; width: auto; aspect-ratio: 1; }
+  .film-play .tri { transition: fill 250ms ease-out; }
+  .film-play:hover .tri { fill: var(--amber); }
+  .film-play span { font-size: 14px; line-height: 1.5; color: var(--paper); }
+  .film-play small { margin-left: 10px; font-size: 14px; color: var(--w60); }
+  .film-play .arc { stroke-dasharray: 1; animation: sd-draw 500ms ease-out 150ms both; }
+  .film-play .gap { animation: sd-fade 500ms ease-out 650ms both; }
   @keyframes sd-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
   @keyframes sd-fade { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes sd-copy { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: none; } }
-  .hero-space figcaption { max-width: 360px; margin-top: var(--space-40); font-size: 16px; line-height: 1.5; color: var(--w60); text-wrap: balance; }
 
-  /* White reading sections: heading, then body, one column */
-  .ai { padding-block: var(--space-100); }
-  .statement h2 { max-width: 960px; font-size: var(--section-heading); line-height: 1; }
-  .statement h2 span { display: block; }
-  .statement p { max-width: var(--measure); margin-top: var(--space-30); font-size: 20px; line-height: 1.75; color: var(--b80); }
+  /* Heading left, content right: the same split for the example and the steps */
+  .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-60); align-items: start; }
+  .split > div > :first-child { margin-top: 0; }
 
-
-  /* One exchange: what the file does, shown once */
-  .evidence { max-width: 960px; margin-top: var(--space-60); padding-top: var(--space-40); border-top: 1px solid var(--b15); }
-  .stat { font-size: clamp(24px, 2.2vw, 30px); font-weight: 500; line-height: 1.25; color: var(--ink); text-wrap: balance; }
-  .evidence .aside { margin-top: 16px; }
-  /* Before AI answers: the example set into the stages it passes through.
-     The amber loop is SEEING.md sending the ask back to the meaning. */
-  .before { margin-top: var(--space-80); }
-  .before-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: var(--space-40); }
-  .before-head h3 { font-size: var(--support-heading); line-height: 1; }
-  .before-line { max-width: var(--measure); margin-top: 16px; font-size: 20px; line-height: 1.5; color: var(--b80); }
-  .toggle { display: inline-flex; border: 1px solid var(--b15); }
-  .toggle button {
-    min-height: 44px; padding: 14px 20px; background: transparent; border: 0; cursor: pointer;
-    font: inherit; font-size: 12px; font-weight: 500; line-height: 1; letter-spacing: .05em; text-transform: uppercase;
-    color: var(--b60); transition: background 250ms ease-out, color 250ms ease-out;
-  }
-  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-  .flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--space-40); }
-  .stage { position: relative; display: flex; flex-direction: column; }
-  .stage:not(.gives)::after { content: "→"; position: absolute; right: calc(var(--space-40) / -2); top: 60%; transform: translate(50%, -50%); color: var(--b50); line-height: 1; }
-  .who { font-size: 12px; font-weight: 500; line-height: 1.5; letter-spacing: .05em; text-transform: uppercase; color: var(--b60); }
-  .box { flex: 1; margin-top: 10px; padding: 20px; border: 1px solid var(--b15); font-size: 18px; line-height: 1.5; color: var(--b80); transition: border-color 250ms ease-out; }
-  .is-on .gives .box { border-color: var(--ink); color: var(--ink); }
-  .loop { grid-column: 2 / 4; grid-row: 2; position: relative; height: var(--space-60); margin-inline: calc(25% - var(--space-40) / 4); border: 1px dashed var(--amber); border-top: 0; }
-  .loop span { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 50%); padding: 4px 10px; background: var(--paper); border: 1px solid var(--amber); color: var(--amber); font-size: 14px; line-height: 1.5; white-space: nowrap; }
-  .check { grid-column: 2 / 4; grid-row: 3; margin-top: var(--space-40); padding: var(--space-30) var(--space-40); border: 1px solid var(--amber); }
-  .question { font-size: 24px; font-weight: 500; line-height: 1.25; color: var(--ink); }
-  .said { margin-top: 10px; font-size: 18px; line-height: 1.5; color: var(--ink); }
-  .shift { max-width: var(--measure); margin-top: 10px; font-size: 18px; line-height: 1.75; color: var(--b80); }
-  .before:not(.is-on) .loop, .before:not(.is-on) .check { display: none; }
-  .is-on .check { animation: sd-fade 250ms ease-out both; }
-  .before > .aside { margin-top: var(--space-40); }
-  .aside { font-size: 14px; color: var(--b60); }
+  /* One request, and what comes before its answer */
+  .example { padding-block: var(--space-100); }
+  .example h2, .use h2 { font-size: var(--section-heading); line-height: 1; }
+  .example h2 span { display: block; }
+  .label { margin-top: var(--space-40); font-size: 14px; line-height: 1.5; color: var(--b60); }
+  .ask { margin-top: 10px; font-size: clamp(24px, 2.2vw, 30px); font-weight: 500; line-height: 1.25; }
+  .ask em { font-style: normal; color: var(--amber); }
+  .seen { max-width: var(--measure); margin-top: 20px; padding-left: 20px; border-left: 1px solid var(--amber); }
+  .seen h3 { font-size: 20px; line-height: 1.25; }
+  .seen p { margin-top: 10px; font-size: 20px; line-height: 1.75; color: var(--b80); }
+  .aside { margin-top: var(--space-40); font-size: 14px; color: var(--b60); }
   .aside a:hover { color: var(--amber); }
 
   .use { padding-block: var(--space-100); }
-  .use-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: var(--space-100); align-items: start; }
-  .use h2 { max-width: var(--measure); font-size: var(--section-heading); line-height: 1; }
-  .use .intro { max-width: var(--measure); margin-top: 20px; color: var(--w80); }
-  .use .button { margin-top: var(--space-40); }
-  .use .note { max-width: var(--measure); margin-top: 20px; font-size: 14px; color: var(--w60); }
-  .use .note + .note { margin-top: 10px; }
-  .use-guide h3 { font-size: 24px; line-height: 1.25; }
-  .use-guide > p { margin-top: 20px; font-size: 16px; color: var(--w80); }
+  .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: var(--space-40); }
+  .steps li { counter-increment: step; position: relative; padding-left: 60px; }
+  .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; font-size: 24px; font-weight: 500; line-height: 1.25; color: var(--amber); }
+  .step { font-size: 24px; font-weight: 500; line-height: 1.25; }
+  .more { margin-top: 10px; color: var(--w60); }
+  .steps .button { margin-top: 20px; }
+  .steps blockquote { max-width: var(--measure); margin-top: 16px; font-size: 16px; line-height: 1.75; color: var(--w60); }
+  .use .note { max-width: var(--measure); margin-top: var(--space-60); font-size: 14px; color: var(--w60); }
   .copy-button {
     margin-top: 20px; padding: 14px 20px; min-height: 44px; font: inherit; font-size: 12px; font-weight: 500;
     line-height: 1; letter-spacing: .05em; text-transform: uppercase; cursor: pointer;
@@ -524,40 +512,20 @@ const description =
   .copy-button:hover { background: var(--amber); }
   .copy-status { margin-top: 10px; font-size: 14px; color: var(--w60); }
   .copy-status:empty { display: none; }
-  .use-guide h4 { margin: var(--space-40) 0 0; font-size: 14px; font-weight: 500; letter-spacing: .05em; text-transform: uppercase; color: var(--w60); }
-  .places { display: grid; gap: 16px; margin: 16px 0 0; }
-  .places div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; font-size: 16px; line-height: 1.5; }
-  .places dt { font-weight: 500; }
-  .places dd { margin: 0; color: var(--w80); }
-  .use blockquote { max-width: var(--measure); margin-top: var(--space-30); padding-left: 20px; border-left: 1px solid var(--amber); font-size: 16px; line-height: 1.75; color: var(--w80); }
 
   .seeing-first { padding-block: var(--space-100) var(--space-80); }
   .seeing-first-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-40); }
   .seeing-first p { max-width: var(--measure); font-size: var(--support-heading); font-weight: 500; line-height: 1.25; color: var(--ink); }
 
-  .doors { margin-top: var(--space-40); }
-  .doors p { max-width: var(--measure); font-size: 16px; line-height: 1.75; color: var(--b60); }
-  .doors a { color: var(--ink); }
-  .doors a:hover { color: var(--amber); }
-
   footer { padding-block: 0 var(--space-60); font-size: 14px; color: var(--b60); }
   footer .wrap { padding-top: var(--space-40); border-top: 1px solid var(--b15); }
   footer .origin { max-width: var(--measure); }
-  footer .origin + .origin { margin-top: 0.75em; }
   .footer-meta { display: flex; flex-wrap: wrap; gap: 10px var(--space-30); margin-top: var(--space-40); padding-top: var(--space-30); border-top: 1px solid var(--b15); }
   footer a:hover { color: var(--amber); }
 
   @media (max-width: 1000px) {
-    .use-grid { grid-template-columns: 1fr; gap: var(--space-40); }
-    .use-grid { gap: var(--space-80); }
-    .hero-grid { grid-template-columns: 1fr; }
-    .hero-space { margin: var(--space-60) 0 0; max-width: 360px; }
-    /* Stages stack; the check sits between the ask and the answer. */
-    .flow { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-40); }
-    .stage:not(.gives)::after { content: "↓"; right: auto; left: 20px; top: auto; bottom: calc(var(--space-40) / -2); transform: translateY(50%); }
-    .loop { display: none; }
-    .check { grid-column: 1; grid-row: 4; margin-top: 0; }
-    .gives { grid-row: 5; }
+    .hero-grid, .split { grid-template-columns: minmax(0, 1fr); }
+    .split { gap: var(--space-40); }
   }
 
   @media (max-width: 760px) {
@@ -570,24 +538,13 @@ const description =
     .hero .names { margin-top: 20px; }
     .hero-actions { flex-direction: column; align-items: stretch; margin-top: var(--space-40); }
     .hero-actions .button { justify-content: center; }
-    .ai { padding-block: var(--space-80); }
-    .statement p { font-size: 18px; }
+    .film-play { gap: 10px; }
     .seeing-first { padding-block: var(--space-80) var(--space-60); }
-    .use { padding-block: var(--space-80) var(--space-60); }
-    .use-grid { gap: var(--space-60); }
-    .stat { font-size: 24px; }
-    .places div { grid-template-columns: 1fr; gap: 2px; }
     footer { padding-block: var(--space-60) var(--space-40); }
   }
 
-  @media (max-width: 380px) {
-    .button { padding: 20px; }
-  }
-
   @media (prefers-reduced-motion: reduce) {
-    .check { animation: none !important; }
-    .box, .toggle button { transition: none; }
-    .hero-figure .arc, .hero-figure .gap, .hero-figure .arrow, .hero-figure .copy { animation: none; }
+    .film-play .arc, .film-play .gap { animation: none; }
     html { scroll-behavior: auto; }
     * { transition-duration: .01ms !important; }
   }
