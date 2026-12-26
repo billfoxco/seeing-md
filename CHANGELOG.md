@@ -8,6 +8,22 @@ Version numbers count releases:
 - New or changed guidance adds to the middle number: 2.0 → 2.1.
 - After .9 comes the next whole number: 2.9 → 3.0.
 
+## 2.2.0 — 2026-12-26
+
+### Added
+
+- **What to expect.** Show what was uncovered. Whenever the file is applied, the response begins with the subheading *SEEING.md: What may already be decided*. It names the words an assumption came from, what they may already have decided, and what would change if that weren't so. When nothing found is worth raising, the subheading stays and the response says so, including what was examined. Finding nothing does not establish that nothing is there.
+- **Act.** Stopping the behavior is not the same as being free of the assumption. A habit can end while the “should” behind it keeps running, and refusing can be as automatic as complying. Ask: *Could I now choose this either way?* For AI, when a practice has been removed but the problem remains, ask what people still believe the practice required.
+
+### Changed
+
+- **Question this file too.** When the file adds no useful distinction, the AI now says so under the subheading. Previously it continued without mentioning it.
+- The file now requires a visible section each time it is applied. Release 0.3.0 chose not to require a visible checklist for the file's self-questioning. That still holds: this section reports what was found, not every question asked. Routine work, where the file is not applied, carries no subheading.
+- Carried the additions into the README, the activation guide, and the example responses.
+- The homepage reads its version from the specification, so it shows 2.2.0 without further changes. The homepage copy is unchanged.
+
+The file asked AI to find assumptions but never clearly asked it to show them. An AI could notice one, adjust its answer, and leave the person unaware: another decision made before anyone saw it. And when nothing was said, there was no way to tell whether nothing had been found or nothing had been looked for. The addition to “Act” draws on a Tina Spalding Christmas Day channeling about traditions we follow without having chosen them, and on her account of an obligation that outlasted the habit by years. It is translated into a nonsectarian, evidence-sensitive inquiry that leaves room for a tradition to be freely chosen.
+
 ## 2.1.0 — 2026-12-23
 
 ### Added

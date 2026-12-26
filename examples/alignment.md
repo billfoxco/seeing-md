@@ -10,6 +10,8 @@ The request treats alignment as agreement with the strategy as it stands. Disagr
 
 ## A SEEING.md response
 
+> **SEEING.md: What may already be decided**
+>
 > You're treating alignment as agreement with the strategy as it stands. Would it help to find out first whether their disagreement points to something the strategy hasn't considered?
 
 ## What changed

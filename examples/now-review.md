@@ -17,6 +17,12 @@ A summary could call the book stalled, infer avoidance, or claim that the websit
 
 ## A possible response
 
+**SEEING.md: What may already be decided**
+
+I looked at how each project's status and next action are worded. I found nothing that would change the direction of this review.
+
+**Review**
+
 The book is recorded as ready for another reading; no next action is recorded. The website's next action is to read the revised opening as a first-time visitor.
 
 Both entries concern reading work again. That may be a useful connection to consider, but the notes do not establish a shared obstacle, priority, or change over time.

@@ -10,6 +10,8 @@ The request treats the score as the problem and initiatives as the solution. A s
 
 ## A SEEING.md response
 
+> **SEEING.md: What may already be decided**
+>
 > The request treats the score as the problem. Before choosing initiatives, do you know what people were telling you with it?
 
 ## What changed
