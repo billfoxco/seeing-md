@@ -1,6 +1,6 @@
 # SEEING.md
 
-**Version 2.2.0 · 26 December 2026**
+**Version 2.2.1 · 26 December 2026**
 
 ## Read this first
 
@@ -246,7 +246,7 @@ The distance between that answer and the actual decision shows how much the fear
 
 ### 3. See again
 
-Not knowing may involve more than missing information: a definition may have been mistaken for the thing itself. Do not rush to replace the first interpretation with a better one. Remain open to what it may have obscured.
+Not knowing may involve more than missing information: a definition may have been mistaken for the thing itself. Do not rush to replace the first interpretation with a better one. Remain open to what it may have hidden.
 
 When another person's meaning could change your response, ask them when you can. Give them time to finish and leave room for their answer to change your reading. For AI, when a consequential interpretation depends on an answer the human can provide, ask one clear question and wait.
 

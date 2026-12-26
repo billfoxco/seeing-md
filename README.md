@@ -1,6 +1,6 @@
 # SEEING.md
 
-**The perception behind intent · Version 2.2.0 · 26 December 2026**
+**The perception behind intent · Version 2.2.1 · 26 December 2026**
 
 `SEEING.md` is a portable perception specification for people and AI. The practice begins in everyday life, before it becomes an instruction to a system. It helps make visible the human assumptions, interpretations, and inherited meanings that can shape a request before they are amplified through an answer, decision, design, or system.
 
@@ -70,7 +70,7 @@ Short cases for leaders and teams show the same move in everyday requests: [resi
 
 ## Current status
 
-Version `2.2.0` (26 December 2026) is the current version. The project lives at [seeing.md](https://seeing.md), and its public source and history live in this repository. See the [changelog](CHANGELOG.md) for what changed.
+Version `2.2.1` (26 December 2026) is the current version. The project lives at [seeing.md](https://seeing.md), and its public source and history live in this repository. See the [changelog](CHANGELOG.md) for what changed.
 
 [`SEEING.md`](SEEING.md) at the repository root is the canonical specification. The site build copies it to `public/SEEING.md`, served at [https://seeing.md/SEEING.md](https://seeing.md/SEEING.md), so the specification is maintained in only one place.
 

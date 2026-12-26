@@ -8,6 +8,12 @@ Version numbers count releases:
 - New or changed guidance adds to the middle number: 2.0 → 2.1.
 - After .9 comes the next whole number: 2.9 → 3.0.
 
+## 2.2.1 — 2026-12-26
+
+### Changed
+
+- **See again.** “Remain open to what it may have obscured” now reads “Remain open to what it may have hidden.” The plainer word is the one Bill uses. The guidance is unchanged.
+
 ## 2.2.0 — 2026-12-26
 
 ### Added
