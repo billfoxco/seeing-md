@@ -4,7 +4,7 @@
  * SEEING.MD HOME PAGE
  * Route: /
  * Type: Page
- * Page version: 2.0.0 (Subtractive pass around the film)
+ * Page version: 2.1.0 (Film in the hero; Suede widths and spacing)
  * -----------------------------------------------------------------------------
  *
  * PURPOSE
@@ -19,8 +19,8 @@
  *
  * EXPERIENCE / STRUCTURE
  * One job per section, nothing said twice.
- * Hero (what it is) → Film (why, and how to try it) → What you'll see →
- * Try it (four steps) → Seeing First → Footer.
+ * Hero (what it is, with the film: why, and how to try it) → What you'll
+ * see → Try it (four steps) → Seeing First → Footer.
  *
  * COMPOSITIONAL PASS (15 October 2026)
  * Retained the original copy and Suede tokens, but composed the middle
@@ -182,6 +182,15 @@
  * own black edge is the frame, so it needs no border. The example shows the section
  * people see since SEEING.md 2.2.0. The film has a 960px measure.
  *
+ * SUEDE WIDTHS, FILM IN THE HERO (26 December 2026)
+ * Checked against Suede's DESIGN.md and briangardner.com. Sections compose
+ * at 1280px, with 640px only for reading; the gutter is Suede's page
+ * padding (spacing 30); no section space exceeds the scale's 100px. The
+ * film sits in the hero beside the headline. Its ring is the play button,
+ * so black on black needs no frame and no second headline: the cover with
+ * words is for LinkedIn. Example and steps share one split: heading left,
+ * content right. Button padding is Suede's 15 / 25.
+ *
  * DEPENDENCIES
  * - Layout: Standalone Astro page; no shared layout dependency
  * - Assets: Embedded open-frame SVG logo/favicon, public /SEEING.md, /film/
@@ -264,7 +273,7 @@ const description =
 
     <main>
       <section class="hero dark" aria-labelledby="hero-title">
-        <div class="wrap narrow">
+        <div class="wrap hero-grid">
           <div class="hero-copy">
             <h1 id="hero-title">We don’t question what we’ve already decided.</h1>
             <p class="names">SEEING.md is a free file you give your AI, so it questions the definition before it builds on it.</p>
@@ -272,21 +281,24 @@ const description =
               <a class="button" href="/SEEING.md" download data-cabin-event="SEEING.md download" onclick="window.fathom?.trackEvent('SEEING.md download');">Download SEEING.md</a>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section class="film" id="film" aria-label="Introduction film">
-        <div class="wrap film-frame">
-          <video id="intro-film" src="/film/seeing-md-intro.mp4" poster="/film/seeing-md-intro-cover.png" width="1920" height="1080" preload="none" controls playsinline aria-label="Before you ask AI: an introduction to SEEING.md, by Bill Fox. 88 seconds, with the words on screen."></video>
-          <button class="film-play" type="button" data-cabin-event="Intro film played" aria-label="Play the introduction, 88 seconds" hidden>
-            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" /></svg>
-          </button>
+          <div class="film" id="film">
+            <video id="intro-film" src="/film/seeing-md-intro.mp4" width="1920" height="1080" preload="none" controls playsinline aria-label="An introduction to SEEING.md, by Bill Fox. 88 seconds, with the words on screen."></video>
+            <button class="film-play" type="button" data-cabin-event="Intro film played" hidden>
+              <svg viewBox="0 0 200 200" fill="none" aria-hidden="true" focusable="false">
+                <path class="arc" pathLength="1" d="M193.7 91.8 A94 94 0 1 1 108.2 6.4" stroke="currentColor" stroke-width="3" />
+                <path class="gap" d="M108.2 6.4 A94 94 0 0 1 193.7 91.8" stroke="var(--amber)" stroke-width="3" />
+                <path class="tri" d="M88 78 V122 L122 100 Z" fill="currentColor" />
+              </svg>
+              <span>Watch the introduction<small>88 seconds</small></span>
+            </button>
+          </div>
         </div>
       </section>
 
       <section class="example" id="what-you-see" aria-labelledby="example-title">
-        <div class="wrap narrow">
+        <div class="wrap split">
           <h2 id="example-title">AI doesn’t add blind spots.<span>It copies yours.</span></h2>
+          <div>
           <p class="label">You ask</p>
           <p class="ask">Help me overcome the team’s <em>resistance</em> to the reorganization.</p>
           <p class="label">Before the answer, you’ll see</p>
@@ -295,12 +307,14 @@ const description =
             <p>You wrote “resistance.” That may already have decided their questions are opposition. What did the team actually say?</p>
           </div>
           <p class="aside">Illustrative example. <a href="/how-it-works/#an-example">See another</a></p>
+          </div>
         </div>
       </section>
 
       <section class="use dark" id="use" aria-labelledby="use-title">
-        <div class="wrap narrow">
+        <div class="wrap split">
           <h2 id="use-title">Try it.</h2>
+          <div>
           <ol class="steps">
             <li>
               <p class="step">Download the file</p>
@@ -319,6 +333,7 @@ const description =
             </li>
           </ol>
           <p class="note">Version {release}. A lens, not the lens: question this file too. It does not prevent misuse, deception, or loss of control.</p>
+          </div>
         </div>
       </section>
 
@@ -331,7 +346,7 @@ const description =
     </main>
 
     <footer>
-      <div class="wrap narrow">
+      <div class="wrap">
         <p class="origin">SEEING.md grew from <a href="https://seedifferent.xyz/#book" rel="noopener"><em>The Perception Miracle</em></a> and more than 500 explorations. Its form was influenced by Brian Gardner’s DESIGN.md. Free under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>.</p>
         <div class="footer-meta">
           <span>© 2026 <a href="https://billfox.co/" rel="author">Bill Fox</a></span>
@@ -394,7 +409,7 @@ const description =
     --section-heading: clamp(36px, 3.8vw, 48px);
     --support-heading: clamp(30px, 3vw, 36px);
     --content: 1280px; --measure: 640px;
-    --gutter: clamp(20px, 4vw, 80px);
+    --gutter: clamp(20px, 3vw, 30px);
     /* Suede spacing presets */
     --space-30: clamp(20px, 3vw, 30px); --space-40: clamp(30px, 4vw, 40px);
     --space-60: clamp(40px, 6vw, 60px); --space-80: clamp(60px, 8vw, 80px);
@@ -414,14 +429,13 @@ const description =
   p { text-wrap: pretty; }
   a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }
   .wrap { width: 100%; max-width: var(--content); margin-inline: auto; }
-  .narrow { max-width: 960px; }
   .site-header, main > section, footer { padding-inline: var(--gutter); }
   .dark { background: var(--ink); color: var(--paper); }
 
   .button {
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    padding: 20px 30px; background: var(--amber); color: var(--paper);
-    border: 1px solid var(--amber); font-size: 12px; line-height: 1;
+    padding: 15px 25px; background: var(--amber); color: var(--paper);
+    border: 1px solid var(--amber); font-size: 12px; line-height: 1.5;
     font-weight: 500; letter-spacing: .05em; text-transform: uppercase; text-decoration: none;
     transition: background 250ms ease-out, color 250ms ease-out, border-color 250ms ease-out;
   }
@@ -440,45 +454,55 @@ const description =
   .header-guide:hover { background: var(--amber); color: var(--paper); border-color: var(--amber); }
 
   .hero { padding-block: calc(80px + var(--space-100)) var(--space-100); }
-  .hero h1 { max-width: var(--measure); font-size: clamp(48px, 4.2vw, 60px); line-height: 1; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-60); align-items: center; }
+  .hero h1 { font-size: clamp(48px, 4.2vw, 60px); line-height: 1; }
   .hero .names { max-width: var(--measure); margin-top: var(--space-30); font-size: 18px; line-height: 1.75; color: var(--w60); }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 20px; margin-top: var(--space-40); }
-  /* Black on white, the film is its own frame. The example's space follows it. */
-  .film { padding-block: calc(1.5 * var(--space-100)) 0; }
-  .film-frame { position: relative; max-width: 960px; }
+  /* The film sits on the hero's own black, so it needs no frame. The ring is
+     the play button: it draws once, then the part we didn't see turns gold. */
+  .film { position: relative; }
   .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--ink); }
   .film-play {
-    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-    display: grid; place-items: center; width: 80px; height: 80px; padding: 0; cursor: pointer;
-    background: var(--amber); color: var(--paper); border: 1px solid var(--amber); border-radius: 50%;
-    transition: background 250ms ease-out;
+    position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+    width: 100%; padding: 0; background: var(--ink); color: var(--paper); border: 0; cursor: pointer; font: inherit;
   }
   .film-play[hidden] { display: none; }
-  .film-play:hover { background: var(--ink); }
+  .film-play svg { height: 72%; width: auto; aspect-ratio: 1; }
+  .film-play .tri { transition: fill 250ms ease-out; }
+  .film-play:hover .tri { fill: var(--amber); }
+  .film-play span { font-size: 14px; line-height: 1.5; color: var(--paper); }
+  .film-play small { margin-left: 10px; font-size: 14px; color: var(--w60); }
+  .film-play .arc { stroke-dasharray: 1; animation: sd-draw 500ms ease-out 150ms both; }
+  .film-play .gap { animation: sd-fade 500ms ease-out 650ms both; }
+  @keyframes sd-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes sd-fade { from { opacity: 0; } to { opacity: 1; } }
+
+  /* Heading left, content right: the same split for the example and the steps */
+  .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-60); align-items: start; }
+  .split > div > :first-child { margin-top: 0; }
 
   /* One request, and what comes before its answer */
-  .example { padding-block: calc(1.5 * var(--space-100)); }
+  .example { padding-block: var(--space-100); }
   .example h2, .use h2 { font-size: var(--section-heading); line-height: 1; }
   .example h2 span { display: block; }
-  .label { margin-top: var(--space-60); font-size: 14px; line-height: 1.5; color: var(--b60); }
-  .example h2 + .label { margin-top: var(--space-80); }
+  .label { margin-top: var(--space-40); font-size: 14px; line-height: 1.5; color: var(--b60); }
   .ask { margin-top: 10px; font-size: clamp(24px, 2.2vw, 30px); font-weight: 500; line-height: 1.25; }
   .ask em { font-style: normal; color: var(--amber); }
   .seen { max-width: var(--measure); margin-top: 20px; padding-left: 20px; border-left: 1px solid var(--amber); }
   .seen h3 { font-size: 20px; line-height: 1.25; }
   .seen p { margin-top: 10px; font-size: 20px; line-height: 1.75; color: var(--b80); }
-  .aside { margin-top: var(--space-60); font-size: 14px; color: var(--b60); }
+  .aside { margin-top: var(--space-40); font-size: 14px; color: var(--b60); }
   .aside a:hover { color: var(--amber); }
 
-  .use { padding-block: calc(1.5 * var(--space-100)); }
-  .steps { list-style: none; margin: var(--space-80) 0 0; padding: 0; counter-reset: step; display: grid; gap: var(--space-60); }
+  .use { padding-block: var(--space-100); }
+  .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: var(--space-40); }
   .steps li { counter-increment: step; position: relative; padding-left: 60px; }
   .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; font-size: 24px; font-weight: 500; line-height: 1.25; color: var(--amber); }
   .step { font-size: 24px; font-weight: 500; line-height: 1.25; }
   .more { margin-top: 10px; color: var(--w60); }
   .steps .button { margin-top: 20px; }
   .steps blockquote { max-width: var(--measure); margin-top: 16px; font-size: 16px; line-height: 1.75; color: var(--w60); }
-  .use .note { max-width: var(--measure); margin-top: var(--space-80); font-size: 14px; color: var(--w60); }
+  .use .note { max-width: var(--measure); margin-top: var(--space-60); font-size: 14px; color: var(--w60); }
   .copy-button {
     margin-top: 20px; padding: 14px 20px; min-height: 44px; font: inherit; font-size: 12px; font-weight: 500;
     line-height: 1; letter-spacing: .05em; text-transform: uppercase; cursor: pointer;
@@ -490,7 +514,7 @@ const description =
   .copy-status:empty { display: none; }
 
   .seeing-first { padding-block: var(--space-100) var(--space-80); }
-  .seeing-first-inner { max-width: 960px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-40); }
+  .seeing-first-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-40); }
   .seeing-first p { max-width: var(--measure); font-size: var(--support-heading); font-weight: 500; line-height: 1.25; color: var(--ink); }
 
   footer { padding-block: 0 var(--space-60); font-size: 14px; color: var(--b60); }
@@ -498,6 +522,11 @@ const description =
   footer .origin { max-width: var(--measure); }
   .footer-meta { display: flex; flex-wrap: wrap; gap: 10px var(--space-30); margin-top: var(--space-40); padding-top: var(--space-30); border-top: 1px solid var(--b15); }
   footer a:hover { color: var(--amber); }
+
+  @media (max-width: 1000px) {
+    .hero-grid, .split { grid-template-columns: minmax(0, 1fr); }
+    .split { gap: var(--space-40); }
+  }
 
   @media (max-width: 760px) {
     .site-header { padding-block: 20px; }
@@ -509,16 +538,13 @@ const description =
     .hero .names { margin-top: 20px; }
     .hero-actions { flex-direction: column; align-items: stretch; margin-top: var(--space-40); }
     .hero-actions .button { justify-content: center; }
-    .film-play { width: 54px; height: 54px; }
+    .film-play { gap: 10px; }
     .seeing-first { padding-block: var(--space-80) var(--space-60); }
     footer { padding-block: var(--space-60) var(--space-40); }
   }
 
-  @media (max-width: 380px) {
-    .button { padding: 20px; }
-  }
-
   @media (prefers-reduced-motion: reduce) {
+    .film-play .arc, .film-play .gap { animation: none; }
     html { scroll-behavior: auto; }
     * { transition-duration: .01ms !important; }
   }
