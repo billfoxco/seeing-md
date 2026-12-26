@@ -4,22 +4,18 @@
  * SEEING.MD INTRODUCTION SESSION
  * Route: /intro/
  * Type: Page
- * Page version: 1.0.0 (9 December 2026)
+ * Page version: 1.1.0 (26 December 2026: the 15 December date removed)
  * -----------------------------------------------------------------------------
  *
  * PURPOSE
- * Registration for a free, live, 30-minute Zoom introduction to SEEING.md on
- * Tuesday 15 December 2026, 8:00 PT / 11:00 ET / 17:00 CET (16:00 UTC).
- *
- * REGISTRATION
- * Set ZOOM_REGISTRATION_URL to the meeting's Zoom registration link. Zoom then
- * collects name and email and sends the joining link, calendar file and
- * reminders. While it is empty, Register opens an email to hello@seeing.md.
+ * A free, live, 30-minute Zoom introduction to SEEING.md, by request. No
+ * date is listed; the button opens an email to hello@seeing.md. To run a
+ * dated session again, add Date and Time rows to the details list and point
+ * the button to the Zoom registration link.
  *
  * STRUCTURE
- * Black hero (what it is, when, Register) → white: what we'll do → footer.
- * (9 December: "Bring one thing" removed; nothing to prepare.) The visitor's own time is added by script when it
- * differs from the three listed zones; without script the listed times stand.
+ * Black hero (what it is, the details, Request) → white: what we'll do →
+ * footer, which points to the film for anyone who'd rather start now.
  *
  * EDITING GUARDRAILS
  * Same Suede tokens as the homepage: Google Sans Flex; black, white and
@@ -28,15 +24,10 @@
  * -----------------------------------------------------------------------------
  */
 
-const ZOOM_REGISTRATION_URL = 'https://us02web.zoom.us/meeting/register/ttPjHI5tR7qw53ZogERk4w';
+const subject = encodeURIComponent('SEEING.md: live introduction');
+const requestHref = `mailto:hello@seeing.md?subject=${subject}`;
 
-const startUtc = '2026-12-15T16:00:00Z';
-const subject = encodeURIComponent('Register: SEEING.md introduction, 15 December');
-const body = encodeURIComponent('Please register me for the SEEING.md introduction on Tuesday 15 December.\n\nName:\n');
-const registerHref = ZOOM_REGISTRATION_URL || `mailto:hello@seeing.md?subject=${subject}&body=${body}`;
-const external = Boolean(ZOOM_REGISTRATION_URL);
-
-const title = 'An introduction to SEEING.md · Tuesday 15 December';
+const title = 'A live introduction to SEEING.md';
 const description =
   'A free, live, 30-minute Zoom introduction to SEEING.md: the file you give your AI, so it questions the definition before it builds on it.';
 ---
@@ -88,24 +79,10 @@ const description =
           <div class="hero-copy">
             <h1 id="hero-title">AI solves the problem you name. <span>Not the one you have.</span></h1>
             <p class="names">A free, live introduction to SEEING.md: the file you give your AI, so it questions the definition before it builds on it.</p>
-            <a
-              class="button"
-              href={registerHref}
-              rel={external ? 'noopener' : undefined}
-              data-cabin-event="Intro session register"
-              onclick="window.fathom?.trackEvent('Intro session register');"
-            >Register</a>
-            <p class="note">{external ? 'Zoom sends your joining link and a calendar invitation.' : 'Opens an email to hello@seeing.md. The Zoom link follows by reply.'}</p>
+            <a class="button" href={requestHref} data-cabin-event="Intro session request" onclick="window.fathom?.trackEvent('Intro session request');">Request a session</a>
+            <p class="note">Opens an email to hello@seeing.md.</p>
           </div>
           <dl class="when" aria-label="Session details">
-            <div><dt>Date</dt><dd>Tuesday, 15 December 2026</dd></div>
-            <div>
-              <dt>Time</dt>
-              <dd>
-                <time datetime={startUtc} id="start">8:00 PT · 11:00 ET · 17:00 CET</time>
-                <span class="local" id="local-time" hidden></span>
-              </dd>
-            </div>
             <div><dt>Length</dt><dd>30 minutes</dd></div>
             <div><dt>Where</dt><dd>Zoom</dd></div>
             <div><dt>Cost</dt><dd>Free</dd></div>
@@ -129,7 +106,7 @@ const description =
 
     <footer>
       <div class="wrap">
-        <p class="origin">Hosted by <a href="https://billfox.co/" rel="author">Bill Fox</a>, author of <a href="https://seedifferent.xyz/#book" rel="noopener"><em>The Perception Miracle</em></a>. Can’t make it? <a href="/">Get the file</a> and start today.</p>
+        <p class="origin">Hosted by <a href="https://billfox.co/" rel="author">Bill Fox</a>, author of <a href="https://seedifferent.xyz/#book" rel="noopener"><em>The Perception Miracle</em></a>. Rather start now? <a href="/#film">Watch the introduction</a>, 88 seconds.</p>
         <div class="footer-meta">
           <span>© 2026 Bill Fox</span>
           <a href="mailto:hello@seeing.md">hello@seeing.md</a>
@@ -138,22 +115,6 @@ const description =
       </div>
     </footer>
 
-    <script is:inline>
-      (() => {
-        const start = document.getElementById('start');
-        const out = document.getElementById('local-time');
-        if (!start || !out || !window.Intl) return;
-        try {
-          const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-          const listed = ['America/Los_Angeles', 'America/New_York', 'Europe/Paris', 'Europe/Berlin', 'Europe/Amsterdam', 'Europe/Brussels', 'Europe/Madrid', 'Europe/Rome', 'Europe/Stockholm', 'Europe/Vienna', 'Europe/Warsaw', 'Europe/Zurich', 'Europe/Copenhagen', 'Europe/Oslo', 'Europe/Prague'];
-          if (!zone || listed.includes(zone)) return;
-          const date = new Date(start.getAttribute('datetime'));
-          const time = new Intl.DateTimeFormat(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' }).format(date);
-          out.textContent = `${time} where you are`;
-          out.hidden = false;
-        } catch { /* listed times stand */ }
-      })();
-    </script>
   </body>
 </html>
 
@@ -214,7 +175,6 @@ const description =
   .when div { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 20px; padding-block: 16px; border-bottom: 1px solid var(--w15); }
   .when dt { font-size: 12px; font-weight: 500; line-height: 1.75; letter-spacing: .05em; text-transform: uppercase; color: var(--w60); padding-top: 2px; }
   .when dd { font-size: 18px; line-height: 1.5; color: var(--paper); }
-  .local { display: block; margin-top: 4px; font-size: 14px; color: var(--amber); }
 
   .agenda { padding-block: var(--space-100); }
   .agenda h2 { font-size: var(--section-heading); line-height: 1; }
