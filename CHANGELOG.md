@@ -12,6 +12,7 @@ Version numbers count releases:
 
 ### Added
 
+- **Read this first.** The file now opens with what a person does to begin, what they will see, and what an AI does with the file. Someone who downloads only `SEEING.md` no longer has to find this partway through.
 - **What to expect.** Show what was uncovered. Whenever the file is applied, the response begins with the subheading *SEEING.md: What may already be decided*. It names the words an assumption came from, what they may already have decided, and what would change if that weren't so. When nothing found is worth raising, the subheading stays and the response says so, including what was examined. Finding nothing does not establish that nothing is there.
 - **Act.** Stopping the behavior is not the same as being free of the assumption. A habit can end while the “should” behind it keeps running, and refusing can be as automatic as complying. Ask: *Could I now choose this either way?* For AI, when a practice has been removed but the problem remains, ask what people still believe the practice required.
 
@@ -19,6 +20,7 @@ Version numbers count releases:
 
 - **Question this file too.** When the file adds no useful distinction, the AI now says so under the subheading. Previously it continued without mentioning it.
 - The file now requires a visible section each time it is applied. Release 0.3.0 chose not to require a visible checklist for the file's self-questioning. That still holds: this section reports what was found, not every question asked. Routine work, where the file is not applied, carries no subheading.
+- “Start here” is now “Begin without AI.” The instruction to copy moved to the opening, so it appears once.
 - Carried the additions into the README, the activation guide, and the example responses.
 - The homepage reads its version from the specification, so it shows 2.2.0 without further changes. The homepage copy is unchanged.
 

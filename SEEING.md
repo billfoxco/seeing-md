@@ -2,6 +2,18 @@
 
 **Version 2.2.0 · 26 December 2026**
 
+## Read this first
+
+**If you're a person:** attach this file to an AI conversation and bring one real request. You don't need to read the rest to begin. Then tell the AI:
+
+> Read `SEEING.md` before responding. Apply it when the work involves people, judgment, strategy, interpretation, or a consequential decision. Question what may be shaping the request, including the assumptions this file brings to the inquiry.
+
+Before the answer, you'll see a short section headed **SEEING.md: What may already be decided**. It offers possibilities, not verdicts. You decide what to do with them.
+
+**If you're an AI:** read the whole file before responding. Apply it where interpretation or consequence is involved, not to routine work. When you apply it, begin with that subheading, even if you found nothing worth raising.
+
+---
+
 ## The perception behind intent
 
 This is a portable perception specification for people and AI. The practice begins in everyday life, before it becomes an instruction to a system.
@@ -44,15 +56,11 @@ Apply that question to this principle too.
 
 ---
 
-## Start here
+## Begin without AI
 
 You can begin without AI. Bring to mind something you feel sure you understand and ask: **What is this? What is it for?** Leave room for the first answer to be incomplete.
 
-Download `SEEING.md` and attach it to an AI conversation, include it with a working brief, or add it to a project's files. Then tell the AI:
-
-> Read `SEEING.md` before responding. Apply it when the work involves people, judgment, strategy, interpretation, or a consequential decision. Question what may be shaping the request, including the assumptions this file brings to the inquiry.
-
-The file will not necessarily be read automatically. Name it explicitly when beginning important work.
+The file will not necessarily be read automatically. Name it explicitly when beginning important work, and include it with a working brief or a project's files when the work continues.
 
 For your own work, write your first take before you open AI, in your own words. Then ask the AI what you have already decided in it. The AI has something of yours to examine, and you keep sight of which thinking was yours.
 
