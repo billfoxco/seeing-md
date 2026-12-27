@@ -361,15 +361,68 @@ const description =
         const film = document.getElementById('intro-film');
         const play = document.querySelector('.film-play');
         if (!film || !play) return;
+// Keep the site's controls, poster and caption tracks. Load HLS only on demand.
+function streamPlayer(video, uid) {
+  const local = video.src;
+  const manifest = 'https://customer-l0dn8urxe87kta5f.cloudflarestream.com/' + uid + '/manifest/video.m3u8';
+  let engine;
+  let ready;
+  function recover() {
+    const time = video.currentTime;
+    const visible = video.getClientRects().length > 0;
+    video.removeEventListener('error', recover);
+    engine?.destroy();
+    engine = null;
+    video.src = local;
+    if (time > 0) video.currentTime = time;
+    if (visible) video.play().catch(() => {});
+  }
+  async function setup() {
+    if (video.canPlayType('application/vnd.apple.mpegurl') && (!window.MediaSource || /Apple/.test(navigator.vendor))) {
+      video.addEventListener('error', recover, { once: true });
+      video.src = manifest;
+    } else if (window.MediaSource) {
+      try {
+        await new Promise((resolve, reject) => {
+          const script = document.createElement('script');
+          script.src = '/welcome/hls-light-1.7.5.min.js';
+          script.onload = resolve;
+          script.onerror = reject;
+          document.head.append(script);
+          setTimeout(reject, 6500);
+        });
+        const Hls = window.Hls;
+        if (!Hls.isSupported()) return;
+        engine = new Hls({ maxBufferLength: 15 });
+        engine.on(Hls.Events.ERROR, (_, data) => {
+          if (data.fatal && engine) recover();
+        });
+        engine.loadSource(manifest);
+        engine.attachMedia(video);
+      } catch {
+        engine?.destroy();
+        engine = null;
+        video.src = local;
+      }
+    }
+  }
+  return async () => {
+    ready ??= setup();
+    await ready;
+    if (video.getClientRects().length) await video.play();
+  };
+}
+        const playFilm = streamPlayer(film, 'b9fb59d0cacb6922d0fa70d481f7bb1e');
         film.controls = false; play.hidden = false;
         play.addEventListener('click', () => {
           play.hidden = true; film.controls = true;
-          film.play().catch(() => {}); film.focus();
+          playFilm().catch(() => { play.hidden = false; }); film.focus();
           window.fathom?.trackEvent('Intro film played');
         });
         film.addEventListener('ended', () => window.fathom?.trackEvent('Intro film finished'));
         // Some browsers refuse a video served whole. Load it all, then let the player's controls take over.
         film.addEventListener('error', async () => {
+          if (film.src !== new URL('/film/seeing-md-intro.mp4', location.href).href) return;
           try {
             const response = await fetch('/film/seeing-md-intro.mp4');
             if (!response.ok) return;
