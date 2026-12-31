@@ -275,7 +275,7 @@ const description =
             <h1 id="hero-title">We don’t question what we’ve already decided.</h1>
             <p class="names">SEEING.md is a free file you give your AI, so it questions the definition before it builds on it.</p>
             <div class="hero-actions">
-              <a class="button" href="/SEEING.md" download data-cabin-event="SEEING.md download" onclick="window.fathom?.trackEvent('SEEING.md download');">Download SEEING.md</a>
+              <a class="button" href="/SEEING.md" download data-cabin-event="SEEING.md download">Download SEEING.md</a>
             </div>
           </div>
           <div class="film" id="film">
@@ -315,7 +315,7 @@ const description =
           <ol class="steps">
             <li>
               <p class="step">Download the file</p>
-              <a class="button" href="/SEEING.md" download data-cabin-event="SEEING.md download" onclick="window.fathom?.trackEvent('SEEING.md download');">Download SEEING.md</a>
+              <a class="button" href="/SEEING.md" download data-cabin-event="SEEING.md download">Download SEEING.md</a>
             </li>
             <li><p class="step">Attach it to an AI conversation</p></li>
             <li>
@@ -414,9 +414,7 @@ function streamPlayer(video, uid) {
         play.addEventListener('click', () => {
           play.hidden = true; film.controls = true;
           playFilm().catch(() => { play.hidden = false; }); film.focus();
-          window.fathom?.trackEvent('Intro film played');
         });
-        film.addEventListener('ended', () => window.fathom?.trackEvent('Intro film finished'));
         // Some browsers refuse a video served whole. Load it all, then let the player's controls take over.
         film.addEventListener('error', async () => {
           if (film.src !== new URL('/film/seeing-md-intro.mp4', location.href).href) return;
@@ -438,7 +436,6 @@ function streamPlayer(video, uid) {
             try {
               await navigator.clipboard.writeText(source.textContent.trim());
               status.textContent = 'Instruction copied.';
-              window.fathom?.trackEvent('SEEING.md instruction copied');
             } catch {
               const range = document.createRange(); range.selectNodeContents(source);
               const selection = getSelection(); selection.removeAllRanges(); selection.addRange(range);
