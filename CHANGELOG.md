@@ -8,6 +8,15 @@ Version numbers count releases:
 - New or changed guidance adds to the middle number: 2.0 → 2.1.
 - After .9 comes the next whole number: 2.9 → 3.0.
 
+## 2.3.0 — 2027-01-01
+
+### Added
+
+- **Discovery and what we already know.** Examine how categories, indexes and recommendations shape what is visible. Distinguish connecting someone with a work from interpreting their experience. Consider what a new inquiry may reveal in work already present without assuming everything must be preserved.
+- The README records question-led discovery at billfox.co as an application, not evidence that AI can see or that insight has occurred.
+
+The guidance emerged from connecting fifteen years of Bill's work while simplifying the infrastructure that holds it. Existing activation instructions, the movement, and the governing principle remain unchanged.
+
 ## 2.2.1 — 2026-12-26
 
 ### Changed
