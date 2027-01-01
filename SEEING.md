@@ -1,6 +1,6 @@
 # SEEING.md
 
-**Version 2.2.1 · 26 December 2026**
+**Version 2.3.0 · 1 January 2027**
 
 ## Read this first
 
@@ -433,6 +433,22 @@ AI should help reveal the lens in the loop, not make the lens more efficient and
 Seeing is not private. Its effects reach everyone a decision touches, and AI extends that reach.
 
 AI scales the seeing that shaped it.
+
+---
+
+## Discovery and what we already know
+
+How we arrange what we know can shape what someone else finds. A category, title, index, search result or recommendation is a view of the material, not the material itself. A useful arrangement can still make other relationships difficult to see.
+
+Before reorganizing knowledge, ask:
+
+> What does someone have to know about our way of seeing before they can find what matters to them?
+
+Notice what we have decided is obsolete, separate or already understood. Something we are ready to discard may have a different significance in a different inquiry. This does not mean preserving everything. Examine what is worth retaining and what can be released.
+
+For AI, distinguish finding a relevant work from understanding the person or knowing what the work will mean to them. Offer a connection with a traceable basis, leave room for a different reading, and acknowledge when nothing relevant was found. Do not equate surprise, agreement, engagement or a recommendation with a change in seeing.
+
+Sometimes the most useful thing AI can do is help someone encounter something that already exists, then leave the discovery to them.
 
 ---
 
