@@ -1,6 +1,6 @@
 # SEEING.md
 
-**The perception behind intent · Version 2.2.1 · 26 December 2026**
+**The perception behind intent · Version 2.3.0 · 2 January 2027**
 
 `SEEING.md` is a portable perception specification for people and AI. The practice begins in everyday life, before it becomes an instruction to a system. It helps make visible the human assumptions, interpretations, and inherited meanings that can shape a request before they are amplified through an answer, decision, design, or system.
 
@@ -34,7 +34,7 @@ For repeated project use, add this to the project's working instructions:
 
 **NOTICE → QUESTION → SEE AGAIN → ACT**
 
-**Notice** the meaning that was already there when you looked. What have you decided about the people involved, including yourself, and what is holding that judgment doing to you? Pay attention to what feels at stake, what you’ve set aside, what you hear when a routine is interrupted, and which voice is answering: what you learned, or what you know. Listen for “should”: it is a decision that arrived before the look. Notice, too, when the work is continuing only because it hasn’t stopped.
+**Notice** the meaning that was already there when you looked. What have you decided about the people involved, including yourself, and what is holding that judgment doing to you? Pay attention to what feels at stake, what you’ve set aside, what you hear when a routine is interrupted, and which voice is answering: what you learned, or what you know. Listen for “should”: it is a decision that arrived before the look. Notice, too, when the work is continuing only because it hasn’t stopped, and what you have exempted from examination.
 
 **Question** what the interpretation depends on. What would have to be true for it to hold? What evidence could change your reading? Notice whom the plan asks to change and what you can reconsider or do from where you stand. Ask whether a rule everyone obeys was discovered or decided, and what makes two goods, or two sides, opposites. Notice when your own conduct is explained by circumstance and someone else’s by character.
 
@@ -46,7 +46,7 @@ For repeated project use, add this to the project's working instructions:
 
 Whenever the file is applied, the response begins with the subheading **SEEING.md: What may already be decided**. Under it, the AI names the words in your request that may carry an assumption, what they may already have decided, and what would change if that weren't so. When it finds nothing worth raising, it keeps the subheading, says so, and says what it examined. That is a report of what it looked at, not proof that nothing is there. Routine work, where the file isn't applied, carries no subheading.
 
-The file will not improve every output, and it does not make AI perceptive or self-aware. When the framing matters, it should help the system distinguish facts from interpretations, test consequential premises against the evidence, and make visible whose change a plan depends on. When missing information or meaning could materially change the result, the AI should ask one clear question and wait for the answer.
+The file will not improve every output, and it does not make AI perceptive or self-aware. When the framing matters, it should help the system distinguish facts from interpretations, test consequential premises against the evidence, notice interpretations that appear settled or neutral without manufacturing doubt, and make visible whose change a plan depends on. When missing information or meaning could materially change the result, the AI should ask one clear question and wait for the answer.
 
 When a gap is minor, the AI should state its assumption briefly and continue. Routine work should remain routine. The pause is not a brake: an assumption caught while it is still one decision costs less than one corrected after it has been repeated many times.
 
@@ -70,7 +70,7 @@ Short cases for leaders and teams show the same move in everyday requests: [resi
 
 ## Current status
 
-Version `2.2.1` (26 December 2026) is the current version. The project lives at [seeing.md](https://seeing.md), and its public source and history live in this repository. See the [changelog](CHANGELOG.md) for what changed.
+Version `2.3.0` (2 January 2027) is the current version. The project lives at [seeing.md](https://seeing.md), and its public source and history live in this repository. See the [changelog](CHANGELOG.md) for what changed.
 
 [`SEEING.md`](SEEING.md) at the repository root is the canonical specification. The site build copies it to `public/SEEING.md`, served at [https://seeing.md/SEEING.md](https://seeing.md/SEEING.md), so the specification is maintained in only one place.
 

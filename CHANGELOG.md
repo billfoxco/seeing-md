@@ -8,6 +8,19 @@ Version numbers count releases:
 - New or changed guidance adds to the middle number: 2.0 → 2.1.
 - After .9 comes the next whole number: 2.9 → 3.0.
 
+## 2.3.0 — 2027-01-02
+
+### Added
+
+- **Notice.** Notice what you have exempted from examination. Look again at something that seems to need no second look. For AI, examine consequential interpretations presented as settled or neutral against available evidence. Do not manufacture doubt; the original interpretation may hold.
+- **Final review.** What did we never think to question?
+
+### Changed
+
+- Updated the README's movement summary, expected behavior and version. The homepage copy remains unchanged; its version is read from the canonical specification.
+
+This release draws on *A Course in Miracles* Lesson 1 and its instruction not to deliberately exclude anything from the exercise, together with the experience described in [*An Architecture of Discovery*](https://billfox.co/writing/an-architecture-of-discovery/). The guidance translates that insight into an evidence-sensitive, nonsectarian practice. The boundaries of inquiry may themselves be shaped by what has already been decided. The original framing may remain appropriate after examination.
+
 ## 2.2.1 — 2026-12-26
 
 ### Changed

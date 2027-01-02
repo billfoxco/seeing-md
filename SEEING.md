@@ -1,6 +1,6 @@
 # SEEING.md
 
-**Version 2.2.1 · 26 December 2026**
+**Version 2.3.0 · 2 January 2027**
 
 ## Read this first
 
@@ -173,6 +173,10 @@ Strain is information. When the practice feels tense or fearful, the old way of 
 Notice the meaning that was already there when you looked. Name any judgment, assumption, emotional charge, familiar pattern, or desired conclusion that appears present, without claiming to know another person’s inner state.
 
 Look first at the boundaries the work draws—what has been named as the problem, what has been placed outside it, what has been counted as one thing. Interpretation is assembled at those edges.
+
+Notice what you have exempted from examination. We tend to question what already looks questionable. Look again at something that seems to need no second look: a metric, a category, a familiar definition, or the purpose everyone has accepted.
+
+For AI, consider whether something presented as settled or neutral carries an unexamined interpretation that could change the work. Check it against the available evidence. It may hold. The purpose is to examine what was exempted, not to manufacture doubt.
 
 Naming is useful. It can also end inquiry. “Problem,” “customer,” “underperformer,” and “strategy” can begin to stand in for what they name. A label can be accurate and still be the lens: true about what it names, and silent about everything else in view.
 
@@ -460,11 +464,12 @@ Awareness does not need to defend an identity.
 Before publishing, shipping, presenting, recommending, or acting, ask:
 
 1. What did we assume at the beginning?
-2. What, if anything, changed in our seeing?
-3. What remains because it is essential?
-4. Where have we over-explained?
-5. Are we inviting a second look or prescribing a conclusion?
-6. What perception will this reinforce if repeated at scale?
+2. What did we never think to question?
+3. What, if anything, changed in our seeing?
+4. What remains because it is essential?
+5. Where have we over-explained?
+6. Are we inviting a second look or prescribing a conclusion?
+7. What perception will this reinforce if repeated at scale?
 
 Then pause once more.
 
